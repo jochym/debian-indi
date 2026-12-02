@@ -1,0 +1,3406 @@
+Package: indi-3rdparty-drivers
+Architecture: amd64
+Version: 1:2.2.6-meta+ab20261202-r24
+Priority: optional
+Section: misc
+Maintainer: Debian INDI Build System <jochym@debian-indi>
+Depends: indi-3rdparty-libs (>= 1:2.2.6-meta+ab20261202-r24)
+Recommends: indi-aagcloudwatcher-ng-dbg, indi-aagcloudwatcher-ng-dbgsym, indi-aagcloudwatcher-ng, indi-aok-dbg, indi-aok-dbgsym, indi-aok, indi-apogee-dbg, indi-apogee-dbgsym, indi-apogee, indi-armadillo-platypus-dbg, indi-armadillo-platypus-dbgsym, indi-armadillo-platypus, indi-asi-dbg, indi-asi-dbgsym, indi-asi, indi-astarbox-dbg, indi-astarbox-dbgsym, indi-astarbox, indi-astroasis-dbg, indi-astroasis-dbgsym, indi-astroasis, indi-atik-dbg, indi-atik-dbgsym, indi-atik, indi-avalon-dbg, indi-avalon-dbgsym, indi-avalon, indi-avalonud-dbg, indi-avalonud-dbgsym, indi-avalonud, indi-beefocus-dbg, indi-beefocus-dbgsym, indi-beefocus, indi-bresserexos2-dbg, indi-bresserexos2-dbgsym, indi-bresserexos2, indi-celestron-origin-dbgsym, indi-celestron-origin, indi-celestronaux-dbgsym, indi-celestronaux, indi-dsi-dbg, indi-dsi-dbgsym, indi-dsi, indi-duino-dbg, indi-duino-dbgsym, indi-duino, indi-eqmod-dbg, indi-eqmod-dbgsym, indi-eqmod, indi-ffmv-dbg, indi-ffmv-dbgsym, indi-ffmv, indi-fishcamp-dbg, indi-fishcamp-dbgsym, indi-fishcamp, indi-fli-dbg, indi-fli-dbgsym, indi-fli, indi-gige-dbg, indi-gige-dbgsym, indi-gige, indi-gphoto-dbg, indi-gphoto-dbgsym, indi-gphoto, indi-gpio-dbg, indi-gpio-dbgsym, indi-gpio, indi-gpsd-dbgsym, indi-gpsd, indi-gpsnmea-dbgsym, indi-gpsnmea, indi-inovaplx-dbg, indi-inovaplx-dbgsym, indi-inovaplx, indi-limesdr-dbg, indi-limesdr, indi-maxdomeii-dbg, indi-maxdomeii-dbgsym, indi-maxdomeii, indi-mgen-dbgsym, indi-mgen, indi-mi-dbg, indi-mi-dbgsym, indi-mi, indi-nexdome-dbg, indi-nexdome-dbgsym, indi-nexdome, indi-nightscape-dbg, indi-nightscape-dbgsym, indi-nightscape, indi-nut-dbgsym, indi-nut, indi-ocs-dbgsym, indi-ocs, indi-openogma-dbg, indi-openogma-dbgsym, indi-openogma, indi-orion-ssg3-dbg, indi-orion-ssg3-dbgsym, indi-orion-ssg3, indi-pentax-dbg, indi-pentax-dbgsym, indi-pentax, indi-playerone-dbg, indi-playerone-dbgsym, indi-playerone, indi-qhy-dbg, indi-qhy-dbgsym, indi-qhy, indi-qsi-dbg, indi-qsi-dbgsym, indi-qsi, indi-rolloffino-dbgsym, indi-rolloffino, indi-rtklib-dbg, indi-rtklib-dbgsym, indi-rtklib, indi-sbig-dbg, indi-sbig-dbgsym, indi-sbig, indi-scopelink-dbgsym, indi-scopelink, indi-shelyak-dbg, indi-shelyak-dbgsym, indi-shelyak, indi-starbook-dbg, indi-starbook-dbgsym, indi-starbook-ten-dbg, indi-starbook-ten-dbgsym, indi-starbook-ten, indi-starbook, indi-svbony-dbgsym, indi-svbony, indi-sx-dbg, indi-sx-dbgsym, indi-sx, indi-talon6-dbg, indi-talon6-dbgsym, indi-talon6, indi-ticfocuser-ng-dbg, indi-ticfocuser-ng-dbgsym, indi-ticfocuser-ng, indi-toupbase-dbg, indi-toupbase-dbgsym, indi-toupbase, indi-tyr-dbgsym, indi-tyr, indi-weather-mqtt-dbg, indi-weather-mqtt-dbgsym, indi-weather-mqtt, indi-webcam-dbg, indi-webcam-dbgsym, indi-webcam, indi-weewx-json-dbgsym, indi-weewx-json
+Filename: pool/main/indi-3rdparty-drivers_2.2.6-meta_amd64.deb
+Size: 1476
+MD5sum: 8baedc88d8ee03c15496c6dc6543b8f9
+SHA1: c39ad81b0455d17af77008b5fce80ea69b79aa35
+SHA256: 92bfc0c70dd1409f61818ecec7e3e7d47e8217428050cd96af7d4641d9f5cda1
+SHA512: baaa273952e207db4b368dfa3e69628d05243f09509e37b4ff11735fa4e6f376f87f2ac9efa81257e8743b4899bf31e587cd169e9d9ea4f89c88b85371ff673b
+Description: Meta-package for INDI 3rd party drivers (amd64)
+ This meta-package recommends all compiled 3rd party drivers
+ for the amd64 architecture.
+ Using Recommends allows users to safely remove or replace individual
+ drivers without breaking the meta-package dependency chain.
+
+Package: indi-3rdparty-drivers
+Architecture: arm64
+Version: 1:2.2.6-meta+ab20261202-r24
+Priority: optional
+Section: misc
+Maintainer: Debian INDI Build System <jochym@debian-indi>
+Depends: indi-3rdparty-libs (>= 1:2.2.6-meta+ab20261202-r24)
+Recommends: indi-aagcloudwatcher-ng-dbg, indi-aagcloudwatcher-ng-dbgsym, indi-aagcloudwatcher-ng, indi-aok-dbg, indi-aok-dbgsym, indi-aok, indi-apogee-dbg, indi-apogee-dbgsym, indi-apogee, indi-armadillo-platypus-dbg, indi-armadillo-platypus-dbgsym, indi-armadillo-platypus, indi-asi-dbg, indi-asi-dbgsym, indi-asi, indi-astarbox-dbg, indi-astarbox-dbgsym, indi-astarbox, indi-astroasis-dbg, indi-astroasis-dbgsym, indi-astroasis, indi-atik-dbg, indi-atik-dbgsym, indi-atik, indi-avalon-dbg, indi-avalon-dbgsym, indi-avalon, indi-avalonud-dbg, indi-avalonud-dbgsym, indi-avalonud, indi-beefocus-dbg, indi-beefocus-dbgsym, indi-beefocus, indi-bresserexos2-dbg, indi-bresserexos2-dbgsym, indi-bresserexos2, indi-celestron-origin-dbgsym, indi-celestron-origin, indi-celestronaux-dbgsym, indi-celestronaux, indi-dsi-dbg, indi-dsi-dbgsym, indi-dsi, indi-duino-dbg, indi-duino-dbgsym, indi-duino, indi-eqmod-dbg, indi-eqmod-dbgsym, indi-eqmod, indi-ffmv-dbg, indi-ffmv-dbgsym, indi-ffmv, indi-fishcamp-dbg, indi-fishcamp-dbgsym, indi-fishcamp, indi-fli-dbg, indi-fli-dbgsym, indi-fli, indi-gige-dbg, indi-gige-dbgsym, indi-gige, indi-gphoto-dbg, indi-gphoto-dbgsym, indi-gphoto, indi-gpio-dbg, indi-gpio-dbgsym, indi-gpio, indi-gpsd-dbgsym, indi-gpsd, indi-gpsnmea-dbgsym, indi-gpsnmea, indi-inovaplx-dbg, indi-inovaplx-dbgsym, indi-inovaplx, indi-limesdr-dbg, indi-limesdr, indi-maxdomeii-dbg, indi-maxdomeii-dbgsym, indi-maxdomeii, indi-mgen-dbgsym, indi-mgen, indi-mi-dbg, indi-mi-dbgsym, indi-mi, indi-nexdome-dbg, indi-nexdome-dbgsym, indi-nexdome, indi-nightscape-dbg, indi-nightscape-dbgsym, indi-nightscape, indi-nut-dbgsym, indi-nut, indi-ocs-dbgsym, indi-ocs, indi-openogma-dbg, indi-openogma-dbgsym, indi-openogma, indi-orion-ssg3-dbg, indi-orion-ssg3-dbgsym, indi-orion-ssg3, indi-pentax-dbg, indi-pentax-dbgsym, indi-pentax, indi-playerone-dbg, indi-playerone-dbgsym, indi-playerone, indi-qhy-dbg, indi-qhy-dbgsym, indi-qhy, indi-qsi-dbg, indi-qsi-dbgsym, indi-qsi, indi-rolloffino-dbgsym, indi-rolloffino, indi-rtklib-dbg, indi-rtklib-dbgsym, indi-rtklib, indi-sbig-dbg, indi-sbig-dbgsym, indi-sbig, indi-scopelink-dbgsym, indi-scopelink, indi-shelyak-dbg, indi-shelyak-dbgsym, indi-shelyak, indi-starbook-dbg, indi-starbook-dbgsym, indi-starbook-ten-dbg, indi-starbook-ten-dbgsym, indi-starbook-ten, indi-starbook, indi-svbony-dbgsym, indi-svbony, indi-sx-dbg, indi-sx-dbgsym, indi-sx, indi-talon6-dbg, indi-talon6-dbgsym, indi-talon6, indi-ticfocuser-ng-dbg, indi-ticfocuser-ng-dbgsym, indi-ticfocuser-ng, indi-toupbase-dbg, indi-toupbase-dbgsym, indi-toupbase, indi-tyr-dbgsym, indi-tyr, indi-weather-mqtt-dbg, indi-weather-mqtt-dbgsym, indi-weather-mqtt, indi-webcam-dbg, indi-webcam-dbgsym, indi-webcam, indi-weewx-json-dbgsym, indi-weewx-json
+Filename: pool/main/indi-3rdparty-drivers_2.2.6-meta_arm64.deb
+Size: 1476
+MD5sum: 428376fabe15fddc23f1abdc1cdbf6af
+SHA1: 80c1766eb5fa0d57452a58012341b660b33d03ef
+SHA256: e715349d1ebcb3584f94364f6ec15866850b668e356122ea69241d3760fac2bb
+SHA512: 189bb5cfccac6f3e1806005629985a4cf1adddd9328dc7e00c21349f6934acc7434cdf730dc4c43cb1f8244078604ac461a674163f33bdf8910aad3e33e2badc
+Description: Meta-package for INDI 3rd party drivers (arm64)
+ This meta-package recommends all compiled 3rd party drivers
+ for the arm64 architecture.
+ Using Recommends allows users to safely remove or replace individual
+ drivers without breaking the meta-package dependency chain.
+
+Package: indi-3rdparty-libs
+Architecture: amd64
+Version: 1:2.2.6-meta+ab20261202-r24
+Priority: optional
+Section: misc
+Maintainer: Debian INDI Build System <jochym@debian-indi>
+Filename: pool/main/indi-3rdparty-libs_2.2.6-meta_amd64.deb
+Size: 832
+MD5sum: f24e4849b803cdf897822a87165df3e2
+SHA1: 15a58d00d00f2b853d32f6dad7838cfa7a96a5f4
+SHA256: c4a4889e2605c9511e09290f68c085d60fb2da14307c894b88b58d5acc710948
+SHA512: 4a14114be70fe07ed6df0018c501d1bcdba59c385c14e640076276cc2334c960e4411146db2a7cb8f4341d2207d39f2d418a0d3c9e84719f835579b879cc8a65
+Description: INDI 3rd party libraries meta-package (amd64)
+  Empty meta-package for compatibility with astroberry-OS repository structure.
+  Version epochs guarantee this package supersedes the astroberry-OS one.
+
+Package: indi-3rdparty-libs
+Architecture: arm64
+Version: 1:2.2.6-meta+ab20261202-r24
+Priority: optional
+Section: misc
+Maintainer: Debian INDI Build System <jochym@debian-indi>
+Filename: pool/main/indi-3rdparty-libs_2.2.6-meta_arm64.deb
+Size: 832
+MD5sum: f95432bd04395926873dd872da20e8db
+SHA1: dc16fe702e79f00a3d37c1f01d54125ad41f3a56
+SHA256: bbdc61028371c061deca95e530e49890f9d8d3e69d79bc9eea9372d6e7a869ec
+SHA512: 78ed28ba6860593c01b2d2b0c1f78b88205ba40c1cf1cef88b47aab965266bb1ec822bf9f2f8b111e95e703c6cf0e3e141042a2caeb997ff106b787facbc9d09
+Description: INDI 3rd party libraries meta-package (arm64)
+  Empty meta-package for compatibility with astroberry-OS repository structure.
+  Version epochs guarantee this package supersedes the astroberry-OS one.
+
+Package: indi-aagcloudwatcher-ng
+Architecture: amd64
+Version: 1.7+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 467
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-aagcloudwatcher-ng_1.7.ab20261202-r27_amd64.deb
+Size: 93024
+MD5sum: 1ef7a63f58de3deb001bd9fd845e4377
+SHA1: 4f6bbadf0774f99c30a63d0a212813cc41cd7c69
+SHA256: 10d76af905c0ea6387ef33cd97cbbe44064510d59e328b87a1f7df3a566df2ac
+SHA512: 17c7dca7a956254438fa0351f97b45b099ce7955391897a1d243b0007f9c19b0a02001c7863c1ecf7994adc1f4fc9c81ca3b5d77f87bc5c6aff61b2f8b53dfb6
+Description: INDI driver for the AAG Cloud Watcher (new api version and anemometer support)
+ INDI driver for the AAG Cloud Watcher using the new INDI Weather API and with anemometer support
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-aagcloudwatcher-ng
+Architecture: arm64
+Version: 1.7+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 543
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-aagcloudwatcher-ng_1.7.ab20261202-r27_arm64.deb
+Size: 86868
+MD5sum: f56178ad7336173fa2a1c529b541f4cf
+SHA1: a45ccd115b3f148a1aa561131e09413dc163e002
+SHA256: 5b737aaf19e4d58e5fb9a52f23911c56ecf298adc4353ed3d141eb4921ae7d25
+SHA512: 9cb4be009da2d89fa146d65b72d7ec3e8673e9d7bcf71d61beeabeda282d9a0b8d8c5ee1f390dcbeb9ef07063b1970ff35c1020c52ba6c56a622bbfb3e650828
+Description: INDI driver for the AAG Cloud Watcher (new api version and anemometer support)
+ INDI driver for the AAG Cloud Watcher using the new INDI Weather API and with anemometer support
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-aok
+Architecture: amd64
+Version: 2.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 90
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 5.2), zlib1g
+Filename: pool/main/indi-aok_2.0.ab20261202-r27_amd64.deb
+Size: 24836
+MD5sum: f7dbf2320c11e8e1d350e22aa06629ba
+SHA1: 790b504ab1a21a641cdac89ead76629dce3e3db3
+SHA256: bdbafd04ca6f64d7733604046257222fd528f9f54e49c37b994a57c96b9b9397
+SHA512: 57cf62b2f4d9cca3996b44353ce59dded4fae6bf48d3216d242fe7ee85e2ab07393bda25f80654b8f7cf7e368736a8a3dd2f5412738366ca7f9c9daa1b56021f
+Description: INDI AOK Skywalker Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-aok
+Architecture: arm64
+Version: 2.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 142
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 5.2), zlib1g
+Filename: pool/main/indi-aok_2.0.ab20261202-r27_arm64.deb
+Size: 22744
+MD5sum: 04e327478059891c62304841b174bf66
+SHA1: 2ebe89d5aeea772bab634c1413affa110b2df11d
+SHA256: 2f94e038a99d9cc25f82826fb3f828084955b7783b934ebbdc1bcb964facd684
+SHA512: 4560c82a9ab86016088c4e1049610e49b09e4e5840e53a46d0d638da68a5cbfa72226cbe5b9b5e0a759b686f725292d4dba4e9cb35cde1d52150446508ddaed5
+Description: INDI AOK Skywalker Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-apogee
+Architecture: amd64
+Version: 1.9+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 154
+Depends: libapogee3, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-apogee_1.9.ab20261202-r27_amd64.deb
+Size: 40168
+MD5sum: 638c5b36a556314daa54ccaf56a4ecbf
+SHA1: 5f78997451bb0807fcd5ac891c829f30b60b8313
+SHA256: 9ab0100c228c95526f167bc36020573059236cde53f3effb2db4fd268de1eaa0
+SHA512: 3fced8fac544ac0a10d5ab4a86812b81512045ccb04c595aa0a35d852b1e749a93f1a74c4b2fcd537ee7780db1790c10fae1040dc1e48e109373c88b6321c880
+Description: INDI driver for Apogee CCDs and Filter Wheels
+ INDI Driver for Apogee CCDs and Filter Wheels
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-apogee
+Architecture: arm64
+Version: 1.9+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 210
+Depends: libapogee3, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-apogee_1.9.ab20261202-r27_arm64.deb
+Size: 34120
+MD5sum: 74636b683185698fd050512f95ff6829
+SHA1: 0a149fb9bb5bd882bae31b3ea212dad6d76791e2
+SHA256: bb537dbec6f13714776cb0a95cbb45c01dd16cf57ca624472bcaace1909d0706
+SHA512: fd5c09076df6a3ed7e9ab8803e0a6d478eb707d0bb47fa9b35bcdaafd0b1a9b5e07938364d5adf7d5ea7b551365ee37d8b263ca048970cce1b73714b4d2a708c
+Description: INDI driver for Apogee CCDs and Filter Wheels
+ INDI Driver for Apogee CCDs and Filter Wheels
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-armadillo-platypus
+Architecture: amd64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 850
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-armadillo-platypus_1.0.ab20261202-r27_amd64.deb
+Size: 122904
+MD5sum: 2c4d82cd4873bc6f6fad5c384c63c82e
+SHA1: 72ca1a1101e5c101bd5bfd5a6b19eb9f4918f13e
+SHA256: 8404770d34cf61b0b55afb39daa19c081cedfa7960918fb58d7fa510580e06f5
+SHA512: 5679cdd81e1b15c3f6f133e9edda1d605190cf3f552478d30f56cbe24367f60a85a039bc90e5be739bd7041e49d94fbd0a896f11a834dde56baba282ab02ce78
+Description: Lunatico Armadillo and Platypus Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-armadillo-platypus
+Architecture: arm64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 998
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-armadillo-platypus_1.0.ab20261202-r27_arm64.deb
+Size: 116036
+MD5sum: cdea08de5bc14ecdd42e1b0ccc405771
+SHA1: f1486f637fa156e4c590fa700eeece9fc62a8524
+SHA256: a45b486e3f7e0a67b510575f41f7cb62c9687f252e76258e85f9d8a26aa351e0
+SHA512: d79e3a35d3e6aac92d5ce079d7e8343d3d6a9d615eaf90305ea5560f53ff47e812a94968ad2ca22021f77de2d1ee1b8ad56e424a4c44f48c4afc8d75a1238bef
+Description: Lunatico Armadillo and Platypus Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-asi
+Architecture: amd64
+Version: 2.6+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 647
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libusb-1.0-0 (>= 2:1.0.16), libasi
+Conflicts: indi-asicam
+Replaces: indi-asicam
+Filename: pool/main/indi-asi_2.6.ab20261202-r27_amd64.deb
+Size: 128744
+MD5sum: 08b0489f69b36c92b420b67369ba5d99
+SHA1: d169e889a56acdd29e50d70db8d3626250732a76
+SHA256: c627db1379649ab88d1824bbd75c923d264b77dde507fc586563884c83061cfa
+SHA512: 5bd9e1e3cc300d869a772086c0fe45029341cdaabf8dbf63708b190162e78866142842377a6671eecae12a14cb8631f46544267a44a3cc6ca596ea7e9b14d102
+Description: INDI Driver for ZWO Optics ASI cameras
+ Driver for ZWO Optics ASI cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-asi
+Architecture: arm64
+Version: 2.6+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 939
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libusb-1.0-0 (>= 2:1.0.16), libasi
+Conflicts: indi-asicam
+Replaces: indi-asicam
+Filename: pool/main/indi-asi_2.6.ab20261202-r27_arm64.deb
+Size: 113308
+MD5sum: f1dcfd2b2d3147c488a3480ff82c61ac
+SHA1: e9b2bb9edb000f06d2266534a44f1327c7b39c4b
+SHA256: 4e071aab9d9c344e061be3d38c561953566b6785b7172ccd15582b32d51f131b
+SHA512: 8f402db121f184d0463079319ea86f5e23a5b9cb8cfe5208c424cf45ca7f852efec901ffd5cbe7ed7b38694d9f72371ab7eb178d4fc8e0035a21224765b5e80c
+Description: INDI Driver for ZWO Optics ASI cameras
+ Driver for ZWO Optics ASI cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-astarbox
+Architecture: amd64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Colin McGill <info@astarbox.co.uk>
+Installed-Size: 71
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-astarbox_1.0.ab20261202-r27_amd64.deb
+Size: 19988
+MD5sum: 62f4cf1e1770461026eadaa3cbd86c0f
+SHA1: b8c504e5fa2c143ca86d17c3a84a65807235acd9
+SHA256: 349720cdcfeeda0e8cfde17506fb251353cfd52e590b838311ef1dfef8c8ae10
+SHA512: 14723b51c338fdf1c8655a7deea9c537cfaa2ef026aed76ab991278a15be82589cb23ce2b20ff824a98bf7b0f2539e7c5bee164f87a418cc04dfa9f3faec2f1e
+Description: INDI Driver for AStarBox
+ INDI Driver for AStarBox power control.
+ This driver is compatible with any INDI client but only works on an AStarBox.
+
+Package: indi-astarbox
+Architecture: arm64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Colin McGill <info@astarbox.co.uk>
+Installed-Size: 79
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-astarbox_1.0.ab20261202-r27_arm64.deb
+Size: 18632
+MD5sum: 854b53b1d3f4fda431b0da4e058c9605
+SHA1: 05ae94122974b98e2eaa034c8bf018bb21cefd5f
+SHA256: 3b530b8513d15d40c361b6c9f9e84db3afd90c162892497d8a565a2dc636bc12
+SHA512: 5da4dc0b329a813dc49e731575cdc2b1c3cf5990f498d64ff4795d32f6a573ca5974c550674d001a64fe84df0a29e09f17c4c34662b1a132234afc1d220ca17a
+Description: INDI Driver for AStarBox
+ INDI Driver for AStarBox power control.
+ This driver is compatible with any INDI client but only works on an AStarBox.
+
+Package: indi-astroasis
+Architecture: amd64
+Version: 1.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 232
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libastroasis
+Filename: pool/main/indi-astroasis_1.1.ab20261202-r27_amd64.deb
+Size: 64020
+MD5sum: 5ac125159db2f2820ded83fe35e1ca9b
+SHA1: 0eb5a09fde0d45317e7c5f27f008ab6cd6551d3a
+SHA256: 2d50cc8d036b4d1843fe69f43af7c31893ce4571370f1e85f63a9d6705e68b83
+SHA512: e1a3efc20f912b315c008a4d70cbd5956b673473c83d458e550c829dc7353196bf1e14f484cb39dc0495fd8187437616ce072eaa4dfc411a57ac56b68b9b7e9b
+Description: INDI Driver for Astroasis focusers
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-astroasis
+Architecture: arm64
+Version: 1.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 276
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libastroasis
+Filename: pool/main/indi-astroasis_1.1.ab20261202-r27_arm64.deb
+Size: 59916
+MD5sum: 373b8a5b45bbb909dc536216b7978bf6
+SHA1: 7380834601c107a9367b43ec333007047efadc0e
+SHA256: 60df7503da8913d84c32a514f90cc054733697b0902cb98a33fbf43b2f09925f
+SHA512: ec293b97194aef60f31652f4383cf4644e516b1c30f4a0d2dd80e85543d15897f92f1592cb15c5b7d0cdc533904035f8833109c6574436a4861971e599f381f8
+Description: INDI Driver for Astroasis focusers
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-atik
+Architecture: amd64
+Version: 3.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 138
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libatik
+Filename: pool/main/indi-atik_3.0.ab20261202-r27_amd64.deb
+Size: 37572
+MD5sum: 27471536ead8632a87a293bb70856262
+SHA1: 5c394e3080f5ce959f32dd8b540948e2a46939e9
+SHA256: 920f34b717c5b8c7bdad5931c08feed7a0617359526d623c4115fe1627d0a6da
+SHA512: 2820a21a1d2f1a549a6df898cc4f964dd6d120929e45b777b02fb6f7c1e150cd9b333a69e7969d0aad2db4d48219c2b6797edf529069f4415b83cf971e95329a
+Description: INDI Driver for Atik cameras and filter wheels.
+ Driver for Atik cameras and filter wheels.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-atik
+Architecture: arm64
+Version: 3.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 210
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libatik
+Filename: pool/main/indi-atik_3.0.ab20261202-r27_arm64.deb
+Size: 33896
+MD5sum: 8580c13a2cdaa5115277168f02aa57fb
+SHA1: f2b514785fbfea3121b3c14a1b581e75c2492ac3
+SHA256: d5ba77fec8d501be3b6bc8c2d723f31da5f7e80caff7e4ea2ca3b376e85f65d0
+SHA512: ce78e504eac95de9501ed7a4bc2cc62ec6e2abe5989a47407e1668e045a8dadfce438b97144462f7b7e36b631e4b82d5e464b71924be35c7896c29edb2b9422d
+Description: INDI Driver for Atik cameras and filter wheels.
+ Driver for Atik cameras and filter wheels.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-avalon
+Architecture: amd64
+Version: 1.14+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 150
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2), zlib1g
+Filename: pool/main/indi-avalon_1.14.ab20261202-r27_amd64.deb
+Size: 45588
+MD5sum: 890f99e92ebf4db1625cf84c8f9e63e0
+SHA1: 41a961c25f26caf4f0372052fcaf47e7b4e7e5c8
+SHA256: 35487256b254c59a8b02d592143623bbf707c6e39d40207b31d08d43753b8377
+SHA512: d1d3606448e9917bacea0bd41e6d09e9b3be2dd2d00701d31ecf28a4935b40439314876f0e7cb2df07c28b1b66ae07ef8597a8d5af5e6075e10c4be985fd5fde
+Description: INDI Avalon Stargo Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-avalon
+Architecture: arm64
+Version: 1.14+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 206
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2), zlib1g
+Filename: pool/main/indi-avalon_1.14.ab20261202-r27_arm64.deb
+Size: 40192
+MD5sum: 43d9bc3edfe871cf6caa33d1484c32a1
+SHA1: 0a3843bec67abd4392e69bc538a80055423a76d1
+SHA256: bb270023004494282a3b744448ffb66b8f567bce177ad6b5424bdee64de31c9e
+SHA512: 3f2ef282638ca3194b2c5ed489f720ea188129d131bb5e42e28f4e7a9867ebbd22b0fe1c5d1daad5aebea3386c02df9135c4e3a5eff0819d8a973be0273bbb78
+Description: INDI Avalon Stargo Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-avalonud
+Architecture: amd64
+Version: 2.2+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 420
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libzmq5 (>= 3.2.3+dfsg), zlib1g
+Filename: pool/main/indi-avalonud_2.2.ab20261202-r27_amd64.deb
+Size: 89820
+MD5sum: c0d7bf5d000e44d29af0f397a67d6a5e
+SHA1: cf484566434a772dd4643db2a00d80a9e05bb534
+SHA256: b6a1332cf25dc0233304d5e52ff21aad72cbc172c6b582e2cd1e0e766a056daa
+SHA512: 55a90bc9b7442476ec1336ecfcfbbf905cbb39c37142342b436d968369e53415303c9cf3c274ef2b981df4e56fa38b64fd08d6cd3d7be789c0ff4ec68b6acd40
+Description: INDI Avalon Unified Drivers.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-avalonud
+Architecture: arm64
+Version: 2.2+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 468
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libzmq5 (>= 3.2.3+dfsg), zlib1g
+Filename: pool/main/indi-avalonud_2.2.ab20261202-r27_arm64.deb
+Size: 80284
+MD5sum: d782e6d181b8f111639186c5ebe221fe
+SHA1: 9456e7f39a82d90484eac4bb805723c94de76ad2
+SHA256: b0a7969af56d0a0218dd71f5f62f862f5293c2bf77a830cfcd7917349033e002
+SHA512: cee710dfa17f9fbe90c321ac73dde403de7eb6f22d0ea8fdb58c597066d1959d7849b16efadc9d4456c1eccc921cf0c52a603f82b56f7521d362b54bb8856668
+Description: INDI Avalon Unified Drivers.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-beefocus
+Architecture: amd64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Andrew Brownbill <andrew.brownbill@gmail.com>
+Installed-Size: 267
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-beefocus_0.1.ab20261202-r27_amd64.deb
+Size: 78216
+MD5sum: e3de5e2f8cc273bcdc97645173a54da3
+SHA1: 37b0d54ea652b770eb1bbf8e7ee36519a75a1611
+SHA256: 1a6de6f1a2d6393c6ec90de3295192a5996ddf998568d57945943edd14ad39c3
+SHA512: 8b24d073418694b55f9419185b23bda95f39137e9a7a6ffc412c556eebcba6a445243bd06711756246bb9068fbc6d50603699023dd1238a6c9d81f6a9cdfe0e3
+Description: INDI Beefocus Driver
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.  The driver interacts with a Bee Focuser using TCP/IP.
+
+Package: indi-beefocus
+Architecture: arm64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Andrew Brownbill <andrew.brownbill@gmail.com>
+Installed-Size: 335
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-beefocus_0.1.ab20261202-r27_arm64.deb
+Size: 72480
+MD5sum: 31d1e6794f6c1395dcd9aa3408c4e543
+SHA1: 061e8a59f9679d52fab842da4bcca30fc9b423e3
+SHA256: a03a11c7b2b3442aeec1cd83b8ad95c60f63de90afd96f63816ca1640f8027c9
+SHA512: 1251df45f064b89a571b1205ea159f3175fc262007186d8fadd5b09ec86a2c1e4ee6699d7df070d44f1cc9e4abdffe8480a4ad9851a9b461656b3bffff26ae56
+Description: INDI Beefocus Driver
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.  The driver interacts with a Bee Focuser using TCP/IP.
+
+Package: indi-bin
+Architecture: amd64
+Version: 2.2.6+ab20261202-r21
+Priority: optional
+Section: misc
+Source: libindi
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 27250
+Depends: libc6 (>= 2.38), libcfitsio10t64 (>= 4.2.0~), libcurl3t64-gnutls (>= 7.16.2), libev4t64 (>= 1:4.04), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), librtlsdr0, libstdc++6 (>= 14), libusb-1.0-0 (>= 2:1.0.9), libxisf0 (>= 0.2.13), zlib1g (>= 1:1.1.4), libindi-data (>= 2.2.6+ab20261202-r21)
+Conflicts: indi-astrolink4, indi-astromechfoc, indi-dreamfocuser, indi-spectracyber
+Replaces: indi-astrolink4, indi-astromechfoc, indi-dreamfocuser, indi-spectracyber
+Filename: pool/main/indi-bin_2.2.6.ab20261202-r21_amd64.deb
+Size: 4410004
+MD5sum: ad0e8f935aac85e59b124e031a5dd395
+SHA1: 7e10655c298d53081887157a958af55969450daa
+SHA256: 78eeba433e3635ad62d3d5b684b6a93a81b3ad7d048b2ba0c9f8fd488a83ab23
+SHA512: 01d7f4fc23f3fd71c31f9149bb415e5924c1c340b4faff1304b5e84693271c26ed9928f1a44decf7799d9b8d47bf7c1487950975393b936a204173b4a1d259d5
+Homepage: http://www.indilib.org/
+Description: INDI server, drivers and tools
+ INDI (Instrument-Neutral Device Interface) is a distributed XML-based
+ control protocol designed to operate astronomical instrumentation.
+ INDI is small, flexible, easy to parse, scalable, and stateless.
+ It supports common DCS functions such as remote control, data acquisition,
+ monitoring, and a lot more.
+ .
+ This package contains the INDI server, the drivers for the supported
+ astronomical instrumentation, and other INDI tools.
+
+Package: indi-bin
+Architecture: arm64
+Version: 2.2.6+ab20261202-r21
+Priority: optional
+Section: misc
+Source: libindi
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 31486
+Depends: libc6 (>= 2.38), libcfitsio10t64 (>= 4.2.0~), libcurl3t64-gnutls (>= 7.16.2), libev4t64 (>= 1:4.04), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), librtlsdr0, libstdc++6 (>= 14), libusb-1.0-0 (>= 2:1.0.9), libxisf0 (>= 0.2.13), zlib1g (>= 1:1.1.4), libindi-data (>= 2.2.6+ab20261202-r21)
+Conflicts: indi-astrolink4, indi-astromechfoc, indi-dreamfocuser, indi-spectracyber
+Replaces: indi-astrolink4, indi-astromechfoc, indi-dreamfocuser, indi-spectracyber
+Filename: pool/main/indi-bin_2.2.6.ab20261202-r21_arm64.deb
+Size: 3978480
+MD5sum: 4f4b0dbeeccd2882000500e437da6c36
+SHA1: b4e8da70d3cd00ea2feaa4def4759fb8e9d02a01
+SHA256: 609c4486c87d347d73ad726abf00250ca175762266b957fdace012095c649270
+SHA512: 419dc1545f78ab7c10e44c905791a385be9f3e6f7d468a995ca1f2041e78f59d3f6da4848f095911573948b0edcab327c8a450b83631e6f7cb33e765043b7e9c
+Homepage: http://www.indilib.org/
+Description: INDI server, drivers and tools
+ INDI (Instrument-Neutral Device Interface) is a distributed XML-based
+ control protocol designed to operate astronomical instrumentation.
+ INDI is small, flexible, easy to parse, scalable, and stateless.
+ It supports common DCS functions such as remote control, data acquisition,
+ monitoring, and a lot more.
+ .
+ This package contains the INDI server, the drivers for the supported
+ astronomical instrumentation, and other INDI tools.
+
+Package: indi-bresserexos2
+Architecture: amd64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 114
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 13.1), zlib1g
+Filename: pool/main/indi-bresserexos2_1.0.ab20261202-r27_amd64.deb
+Size: 31844
+MD5sum: b02ef6bdf25f3fe9ce4969843500892a
+SHA1: aa93b91981e5d1d11f7aaab20337cdce75290117
+SHA256: a92749f94bc7064ea13f5ed9ad3f632f61999a5a5569830521ae4d46258a89e5
+SHA512: f4fa72278f28d6b7a662c2c00db8ab442f443af53095a5928732d0a12597ac9f9ec9ba1a37b8c6ead76065b4c97dacd4947cacbf9070cad922a69672415fd9a4
+Description: INDI Exos II GoTo Telescope Mount Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+ This is a basic driver for the Bresser Exos II GoTo telescope mount controller, allowing the connection to INDI clients.
+
+Package: indi-bresserexos2
+Architecture: arm64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 142
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 13.1), zlib1g
+Filename: pool/main/indi-bresserexos2_1.0.ab20261202-r27_arm64.deb
+Size: 29252
+MD5sum: 6e6e3571ba8a015650eb8a203d885abc
+SHA1: eaec5827dad86ec5857064c66be4b8bfbcdf3a12
+SHA256: 5c05ffb897ee117bdca9b9c3c8c503ed6b2791f79c9e5359a3af29aad5d419be
+SHA512: 59554b244e1c32c9bab544e4c335e232a60016d8ea271b9151536555c6950ff5348027ca0569c7aa200d36e26911907b1f5225af3d155179d4c7b627d5b7dc05
+Description: INDI Exos II GoTo Telescope Mount Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+ This is a basic driver for the Bresser Exos II GoTo telescope mount controller, allowing the connection to INDI clients.
+
+Package: indi-celestron-origin
+Architecture: amd64
+Version: 2.1.7.1-1+ab20261202-r27
+Priority: optional
+Section: science
+Maintainer: INDI Library <indi-devel@lists.sourceforge.net>
+Installed-Size: 303
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libqt6core6t64 (>= 6.8.2), libstdc++6 (>= 11), libtiff6 (>= 4.0.3)
+Filename: pool/main/indi-celestron-origin_2.1.7.1-1.ab20261202-r27_amd64.deb
+Size: 91704
+MD5sum: 2ea72811e50ad5ef5cd85a407bde2aa3
+SHA1: b1d43b9a9abac4a539f0d0962ddae4a9eddedd52
+SHA256: 60f9667a4768724dc1a58ea9271b252775d028794c1e07db78305455e7cb57db
+SHA512: 07938a0978cd5ddfb3df4321661163892e524893cb0ab3ada8bd8a2efe05c8818d63cf2058a46b1c7823e2dea29481e59a838305f302d78f3117c35ddf2d8482
+Description: INDI driver for Celestron Origin telescope
+ This package provides the INDI driver for Celestron Origin intelligent
+ telescope system with integrated camera and plate solving.
+
+Package: indi-celestron-origin
+Architecture: arm64
+Version: 2.1.7.1-1+ab20261202-r27
+Priority: optional
+Section: science
+Maintainer: INDI Library <indi-devel@lists.sourceforge.net>
+Installed-Size: 335
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libqt6core6t64 (>= 6.8.2), libstdc++6 (>= 11), libtiff6 (>= 4.0.3)
+Filename: pool/main/indi-celestron-origin_2.1.7.1-1.ab20261202-r27_arm64.deb
+Size: 81472
+MD5sum: c0a50a142db5182f74a009101cf86927
+SHA1: 8ee819bc92dbb6e81ffba8b35468ffb7b5f25cde
+SHA256: f1fe3e5ed7fb5edfc56581a97579b039ba26fc79701a40d1b5c1bc0e9318a348
+SHA512: 57fd09f3c26dc0bb6fa4dcb0ff8cb1920ac940830317be9724199c7c9a08d8f7a746d05f775d9a3336c972c2f38c157d98796691e1b5dbc2093310be06358b1b
+Description: INDI driver for Celestron Origin telescope
+ This package provides the INDI driver for Celestron Origin intelligent
+ telescope system with integrated camera and plate solving.
+
+Package: indi-celestronaux
+Architecture: amd64
+Version: 1.6+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Pawel T. Jochym <jochym@wolf.ifj.edu.pl>
+Original-Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 193
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 13.1)
+Filename: pool/main/indi-celestronaux_1.6.ab20261202-r27_amd64.deb
+Size: 61496
+MD5sum: e34efbdd8c735b808ee5b4c5cfc093cb
+SHA1: 09b5b9308c8c668032d8010eaa98d11d7ad99526
+SHA256: b37bf7aec2f987388fc4a87ba81b37433107bdb47c7f9b94b2e7ef538f4b2a44
+SHA512: 2635bf37a345e77a1e0a99ddeced55929d09dd72ee933297444a94038e228f25913862023634c675f29559bd3e7abe699d07a2c67bfa34ad7d718e3b01cf6bbc
+Description: INDI driver for Celestron mounts in AUX mode.
+ .
+ This is a driver for Celestron telescope mounts working in the AUX mode without hand controller.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-celestronaux
+Architecture: arm64
+Version: 1.6+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Pawel T. Jochym <jochym@wolf.ifj.edu.pl>
+Original-Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 209
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 13.1)
+Filename: pool/main/indi-celestronaux_1.6.ab20261202-r27_arm64.deb
+Size: 55644
+MD5sum: 3d215481bcf4acd0709bda6005e92a3e
+SHA1: 88f65eefacd09496daced3acc3fa3ecd4d26faa9
+SHA256: c7af821bb65325e599e041fa608c1e761dea7e1ba4979d34a676d92783c5ef3d
+SHA512: 82c9d5c465be51903b2b46d00eb23376e4154761a0053616ff6aef59a00a8a30cd4237dc038ade3dd6e91e871ef717fe1273e6237891e859a3b0317ba2410866
+Description: INDI driver for Celestron mounts in AUX mode.
+ .
+ This is a driver for Celestron telescope mounts working in the AUX mode without hand controller.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-dsi
+Architecture: amd64
+Version: 0.4+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 211
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.9), fxload
+Filename: pool/main/indi-dsi_0.4.ab20261202-r27_amd64.deb
+Size: 55084
+MD5sum: e0cb32bd6055ec22480bafe4798c69d5
+SHA1: 5cef40811e5d1aa52ed7c29f97e6f1e2448827c4
+SHA256: ab570d169eeda10a0bc08b05b42a1ec63cc701e5b4d6fa07a4ed7a3652ff2a3f
+SHA512: 650e1d82ea0a7847f120f745e6cab1125825eda48383f2bf81ac1c65c00120a8afec8113cc09d6f4a9e556a19f3a310800a94743bd5a79d1d1431918ea537cf7
+Description: INDI Meade DSI Pro I/II/III Driver
+ Driver for Meade DSI Pro I/II/III camera.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-dsi
+Architecture: arm64
+Version: 0.4+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 235
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.9), fxload
+Filename: pool/main/indi-dsi_0.4.ab20261202-r27_arm64.deb
+Size: 48932
+MD5sum: 05882ee371fff21333d7404716c35f0e
+SHA1: 5d79edfbc6fb4620c4b4a69a166efd86b4572bca
+SHA256: f2fd1f201373e2a12ac887c02ad6b8db63007628f16bc848f7a48b0bcf0ee1d5
+SHA512: 813428fbca11e904fac31048fab485a2c5b2ffa125265e450b9e8a4afeaad0e7d30bc0554fc34aca542f44ef24b99629e35ee17393b5b30392558c0d91cf1ade
+Description: INDI Meade DSI Pro I/II/III Driver
+ Driver for Meade DSI Pro I/II/III camera.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-duino
+Architecture: amd64
+Version: 1.21+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 308
+Depends: libc6 (>= 2.38), libcurl3t64-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-duino_1.21.ab20261202-r27_amd64.deb
+Size: 83396
+MD5sum: 338fb77755950522fbe207b5bc350bfe
+SHA1: b43f9eef7dffd03153564618b0f9b5d253a1be45
+SHA256: 17c6b488c3fb3173ad99a36bf0db748afe52a234145b8c5387fd8a163914b678
+SHA512: 863b060569a7c61d8bb6bee6f1ceec92eee4b49c7675dd25a062e3f92da4f5c5ab902a919ed5b483d3f592af765173817485da98a66981dfb72d392cac8d284d
+Description: INDI Arduino driver.
+ .
+ This driver enables utilizing Arduino boards as general propouse I/O. This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-duino
+Architecture: arm64
+Version: 1.21+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 376
+Depends: libc6 (>= 2.38), libcurl3t64-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-duino_1.21.ab20261202-r27_arm64.deb
+Size: 74004
+MD5sum: 0e3ed8d57cfb7038c56d80e8ade9c9d6
+SHA1: 8fc60b3020adbce6dadc87e35b11f31faa03bf05
+SHA256: 12c719eebeafd047f326be8c8c0848f41895cd4a4b1b1e8cfdb697c235dbaf51
+SHA512: 428220f7083a180258ed06f48ff382f1959c832c6dfe99ce87f75ffd71d566a261d51babc97fe996512b4e570a0024976beab31428a4a7cf11ee4fc76f36de93
+Description: INDI Arduino driver.
+ .
+ This driver enables utilizing Arduino boards as general propouse I/O. This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-eqmod
+Architecture: amd64
+Version: 1.3+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 1346
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 14), zlib1g
+Filename: pool/main/indi-eqmod_1.3.ab20261202-r27_amd64.deb
+Size: 183852
+MD5sum: c3a930984242384533be10ac5fcaca38
+SHA1: eed2ab76bc241e54c5d825116cc755332e80f70b
+SHA256: 93b54ab21ad6896e7b622d29c2c4dede2776fa541fef87e4297a358eb7bf5368
+SHA512: dbab024e90c6a9daff82d453cf3288297453de60f61e930984c6d73dbfb5d887b8018c13823f6b4d45df9328bf0606b1212e620d69676af480df51654588f49a
+Description: INDI EQMod Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+ This INDI driver interacts with a mount controller using the Skywatcher Protocol through a serial link.
+ It can directly drive Skywatcher and similar mounts through a serial port after a conversion of signal levels (see EQDIRECT interface), or any other mount hardware which uses this protocol.
+
+Package: indi-eqmod
+Architecture: arm64
+Version: 1.3+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 1326
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 14), zlib1g
+Filename: pool/main/indi-eqmod_1.3.ab20261202-r27_arm64.deb
+Size: 160836
+MD5sum: 5c042aae5a18af4a27bd237ed68be8d1
+SHA1: 1c43bda19dd3bac9842ecc8f4fb3ffae38e93b9e
+SHA256: 854e62ce6089fc14e56bed062407f919d438da19e23488394aa9b31bacc40710
+SHA512: 1916d2d706c6dc66960038f015ad96393ce2baaa8f7ea42682464be7c8c8615a0dfe09e874abf8cfa1318993db90f4d8def17b8fe059e24905c72755361b8544
+Description: INDI EQMod Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+ This INDI driver interacts with a mount controller using the Skywatcher Protocol through a serial link.
+ It can directly drive Skywatcher and similar mounts through a serial port after a conversion of signal levels (see EQDIRECT interface), or any other mount hardware which uses this protocol.
+
+Package: indi-ffmv
+Architecture: amd64
+Version: 0.3+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 55
+Depends: libc6 (>= 2.34), libdc1394-25 (>= 2.2.6), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-ffmv_0.3.ab20261202-r27_amd64.deb
+Size: 12652
+MD5sum: 8630fe4b59618afef080d7b171a4216f
+SHA1: 7b08b783b2d35e82cc615ed3ef95315b0f4f6f90
+SHA256: c71e4b9f4069df127253c1108305095782afe091be5a224ab0b99bc3cc2f1bda
+SHA512: 76c62a9bee831adb36ea8e053a6b35f6a6aa0b92c2b17cd22105f48c433347e792ab17314697c99090adcad5c96e68aea1c475e9d08d4ef1a6c9efdb57051748
+Description: INDI Driver for Point Grey Firefly MV cameras.
+ Driver for Point Grey Firefly MV cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-ffmv
+Architecture: arm64
+Version: 0.3+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 83
+Depends: libc6 (>= 2.34), libdc1394-25 (>= 2.2.6), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-ffmv_0.3.ab20261202-r27_arm64.deb
+Size: 12436
+MD5sum: 9bd7f1fd77b7ae983d2044da8bfb73cc
+SHA1: a07b750b26dc794ee58a5fb659791131da36925c
+SHA256: 72ce6ca27c6ae4142937f48c59b1fda833b1d7b729873b595943ffd56fcfc659
+SHA512: cde8b6a56295ff86e698f0f8894e4d2afa1479348a734f44c75e769dbc7fe78cbe470afddb20b3c2144f7f26fd254fd1c39bf0c36a01d7173c87e34f8e83013e
+Description: INDI Driver for Point Grey Firefly MV cameras.
+ Driver for Point Grey Firefly MV cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-fishcamp
+Architecture: amd64
+Version: 1.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 58
+Depends: libc6 (>= 2.34), libfishcamp1t64 (>= 1.2+20220607003151), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-fishcamp_1.1.ab20261202-r27_amd64.deb
+Size: 14212
+MD5sum: 6069d9ec40dfd496d372003dc5736f80
+SHA1: c9eacff71c81a959deeef00660e41f8bc229dceb
+SHA256: 61ab2b842e7058527d43ff759aa2d635c988578c5a919b36bd13a7c8bee7efea
+SHA512: a7a8bdd10b9fac7ba4224a28e41828b02b986073656b8c07609f3e3bfc849bf5bfdafccb0fc8cbad33225c1ae186723984daf102ede52d793b8c97c9d521e7ba
+Description: INDI Fishcamp CCD Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-fishcamp
+Architecture: arm64
+Version: 1.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 78
+Depends: libc6 (>= 2.34), libfishcamp1t64 (>= 1.2+20220607003151), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-fishcamp_1.1.ab20261202-r27_arm64.deb
+Size: 13828
+MD5sum: c692f642343ce4b6ab86235339fe2ff2
+SHA1: 2c72a1c1c498e2bfdbdc6153f5c3190a0440889e
+SHA256: 24faecf0179c3f3eb3248160bb47e5be7e1abe1432e6d01d5311bcac7043b8f7
+SHA512: c3cef6d1d1157496e74a8da3f5cc99d0e9ff7632e6554c52bf7afbd02a6081761b9029f5abef84d1797025ef480ea3d0031c2d24d776eee7746ff549ad99dad3
+Description: INDI Fishcamp CCD Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-fli
+Architecture: amd64
+Version: 1.5+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 228
+Depends: libc6 (>= 2.34), libfli2, libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-fli_1.5.ab20261202-r27_amd64.deb
+Size: 54896
+MD5sum: 31884c6badacdc665ce30fa967748f79
+SHA1: f3a4764a669aea52cf298a7232c5a4a241c94b9f
+SHA256: 025caf7bb9ac755ba2e2658d7628eeab2cbc5d1ee5ed06c359f7fae052c0dc2e
+SHA512: 1b91f7fdb624cd133a43255304a993fec1084770b0a34ba2bfad732bc82db11908b016f7636a1074e35fef1741b204001a2cc4e4464e7a3523ecfc7333df5669
+Description: INDI FLI CCD & Focuser Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-fli
+Architecture: arm64
+Version: 1.5+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 344
+Depends: libc6 (>= 2.34), libfli2, libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-fli_1.5.ab20261202-r27_arm64.deb
+Size: 49608
+MD5sum: 28ac8a291fa3d0afd1fe6e744bd8a5d2
+SHA1: 1127d17f5fb4baa85eeb1de11912ffdf2e89bb46
+SHA256: 58a737c3a5384d6976fc5ec68edc38262d6cb6b98cf11ca60f3282d071fa372e
+SHA512: c13e22de93b1d175faa420a002f6c5f9b8c5fbe663744985fd3e8339202f1550a4589a62ebac7c0b097a5891d76ad7963b18eb513f434333c3923830fd8750f1
+Description: INDI FLI CCD & Focuser Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-gige
+Architecture: amd64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 107
+Depends: libaravis-0.8-0 (>= 0.8.34), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libindi1, libstdc++6 (>= 12)
+Filename: pool/main/indi-gige_0.1.ab20261202-r27_amd64.deb
+Size: 30736
+MD5sum: 1bf301e0d8c02637bdbc9a12b215ed56
+SHA1: 02127d310ad4df024dcdff7cd40367479b201216
+SHA256: 6716f19232c2ff35643412ec093aa04270b45fdfef318238fd836267970e1a96
+SHA512: e6db6aaec1fd19861f9ea3510d583df2e6076f3bf97d553de16ae4607f2e0b926d01cf2abb45dd4c94a5f35461158b118c9f7dfde8f85476a36147a7f6b45f22
+Description: This package provides basic support for most GigE machine vision cameras through Project Aravis.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-gige
+Architecture: arm64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 143
+Depends: libaravis-0.8-0 (>= 0.8.34), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libindi1, libstdc++6 (>= 12)
+Filename: pool/main/indi-gige_0.1.ab20261202-r27_arm64.deb
+Size: 27976
+MD5sum: da9bb0c78d4301084d304d35f19e6e69
+SHA1: 5f6f694f33cabc38c82c2390628d652811585d5b
+SHA256: aeff84babbfc2c84d94a90033bf1fa9026598892763d8cc75c9ad0b9677d1c62
+SHA512: e236187f9cf68c365e6bc39eacf73f396b881d5b8abed48b1ee222a6db62bcb5624f03072eb224ab6a69cda0d08a73e21c3bcd95bb97eea55fc328b4831b9cb0
+Description: This package provides basic support for most GigE machine vision cameras through Project Aravis.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-gphoto
+Architecture: amd64
+Version: 3.4+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 304
+Depends: libc6 (>= 2.38), libcfitsio10t64 (>= 4.2.0~), libgcc-s1 (>= 3.0), libgphoto2-6t64 (>= 2.5.10), libgphoto2-port12t64 (>= 2.5.10), libindi1, libjpeg62-turbo (>= 1.3.1), libraw23t64 (>= 0.21.1), libstdc++6 (>= 11)
+Filename: pool/main/indi-gphoto_3.4.ab20261202-r27_amd64.deb
+Size: 79764
+MD5sum: ea9d1a7ab5c5c5432bf4862f76b84ff4
+SHA1: 05aecdcd2ac2b17a6d7d317da34ba1862d736ae9
+SHA256: 8939820a61621271ea6ce729b020236736301a9cf2926e7840e08a23594403fd
+SHA512: bdc52001be70bc37d670834b3a0548234e8a749aa63d7fe53bd6178bd0ae35633adab24e5cd41e1acfdc5b377ef903f4f63c3aea06e4bc71777998e206d33f0e
+Description: INDI GPhoto (DSLR) Camera Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.  The driver can operate any camera supported by GPhoto2.
+
+Package: indi-gphoto
+Architecture: arm64
+Version: 3.4+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 348
+Depends: libc6 (>= 2.38), libcfitsio10t64 (>= 4.2.0~), libgcc-s1 (>= 3.0), libgphoto2-6t64 (>= 2.5.10), libgphoto2-port12t64 (>= 2.5.10), libindi1, libjpeg62-turbo (>= 1.3.1), libraw23t64 (>= 0.21.1), libstdc++6 (>= 11)
+Filename: pool/main/indi-gphoto_3.4.ab20261202-r27_arm64.deb
+Size: 68608
+MD5sum: 8c5e947f04fb6c0ed84f3f578a919a2e
+SHA1: 75360dbec3db5bd1844a0e172e59d97bfd8c96b2
+SHA256: ba22a16c07912ca3d22e29b5a7872083ffa42c6fa85ab795384a953eb6148ff0
+SHA512: df7def4fbca1606ca0e14197b001961aab684d9b5883b723a6fd067853b4b784a86d5bd9822edd835f4533b6d1743e90ca700652e73ae82a6250a9fe8de57271
+Description: INDI GPhoto (DSLR) Camera Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.  The driver can operate any camera supported by GPhoto2.
+
+Package: indi-gpio
+Architecture: amd64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 139
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgpiod3 (>= 2.1), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-gpio_0.1.ab20261202-r27_amd64.deb
+Size: 43844
+MD5sum: 3c0d0dff40b4f1102c6c3a6f1c1099da
+SHA1: 6bf84c589cf7462edd584b7c12bb782139c60f66
+SHA256: 625b747568c8c2e7ce9e8bc280acea01f64080a4bf66563a7d2a36884b42e003
+SHA512: 04d41d9f00f37c41ee7c49f70c34c50d151910f4e6485f4c08e72e5fdec064350d25f8e4284ac0c56a0375d294acbee6675a68f4f0b612a73d809197235291f5
+Description: INDI Driver for GPIOD
+ INDI Driver for Boards with GPIOs to read digital inputs and toggle digital outputs.
+ This driver is compatible with any INDI client.
+
+Package: indi-gpio
+Architecture: arm64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 143
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgpiod3 (>= 2.1), libindi1, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-gpio_0.1.ab20261202-r27_arm64.deb
+Size: 37588
+MD5sum: 8e78fe91f20484c12f636a8bbe4aa548
+SHA1: 7091429aafaa8a83f25656f87f207690946a0ec8
+SHA256: a1ea9256d69bf628ecf8f80221164c0d9568376de2b5fb988579d43c6db263ec
+SHA512: 75c7bfa1abb6bdb2491b2493471121a888316e7ab148638c433fb6b6bb646049dc4f52d2dd7277cd47202d0805b889489e291d71f9660f94cee87da0962ff915
+Description: INDI Driver for GPIOD
+ INDI Driver for Boards with GPIOs to read digital inputs and toggle digital outputs.
+ This driver is compatible with any INDI client.
+
+Package: indi-gpsd
+Architecture: amd64
+Version: 0.6+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Pawel T. Jochym <jochym@wolf.ifj.edu.pl>
+Original-Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgps30t64 (>= 3.20), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 5.2)
+Filename: pool/main/indi-gpsd_0.6.ab20261202-r27_amd64.deb
+Size: 10720
+MD5sum: 558c7ebd996488869208168c3388e843
+SHA1: 3c38e6de70f1135efaf1185f2b0fbe1812a66afb
+SHA256: 0dcaa05a00d8a864f381f0f70ec69f8eac18c63b8a5ca82fa41695f4a18c08cc
+SHA512: b4d88d53d93187195574cba45f9a7d3d5773d8ab4c100448ca6c81a60ef783a842031a8dd799a9c04207cc3e07b4055aa94da9fd82407efec53da7633f9098c8
+Description: INDI driver for gpsd gps daemon.
+ .
+ This is an INDI driver for GPSd daemon.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-gpsd
+Architecture: arm64
+Version: 0.6+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Pawel T. Jochym <jochym@wolf.ifj.edu.pl>
+Original-Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 79
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgps30t64 (>= 3.20), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 5.2)
+Filename: pool/main/indi-gpsd_0.6.ab20261202-r27_arm64.deb
+Size: 10044
+MD5sum: 0da1130e7363fe05de10d4fa9e2136d2
+SHA1: bf46a632450dbee7b363403593040cd32ce0cd7c
+SHA256: cdc395664ce8e567aa061b3b7389379e44ec783abd1e9f2b7d35c9291757a1d0
+SHA512: 17aa2402cc31ca4bb34ffcc88a3171f84b563fea4c5ac6db5f8e7c3ca537fc72733d0da952934fc4c1e996e389e411fd58878d4a85c6750b387c8b881d5acd1d
+Description: INDI driver for gpsd gps daemon.
+ .
+ This is an INDI driver for GPSd daemon.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-gpsnmea
+Architecture: amd64
+Version: 0.2+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 51
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-gpsnmea_0.2.ab20261202-r27_amd64.deb
+Size: 13076
+MD5sum: 1d65dfbe257725fdc80bab661afd520a
+SHA1: 8a54ec5031545af0e4a4956f597e9da0a1455d5c
+SHA256: 51c7d82e5626919c36f9e67061352fbd0c638b377dccf4fe12cab81f1ce5a52f
+SHA512: 0836e239893135fb079c0980095c6d872d904326c8db2a127f9e6aded52d5c5707275293d7200658df4619baacbc613c0b8d446b0a58fc1eafcc776999a0e334
+Description: INDI driver for GPS NMEA streams.
+ .
+ This is an INDI driver for GPS NMEA streams.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-gpsnmea
+Architecture: arm64
+Version: 0.2+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 79
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-gpsnmea_0.2.ab20261202-r27_arm64.deb
+Size: 12600
+MD5sum: 1ddf98d25e1bdd573abd7d2ac86506b0
+SHA1: e731703f82a2e51d6b0a5ed090497e63a37b0ce5
+SHA256: 4d96806c9a45cd6285ee46facab56d51cf4c40949cbecc50a6c81ced750e207f
+SHA512: de1d548743b8db69eb63758132bb16cb49388b8b016be353d6dcbae4a658badb74b8bc60e2f58bb52dd0197183fae0bdd40db435ae75da7a843d7951f89cc1f2
+Description: INDI driver for GPS NMEA streams.
+ .
+ This is an INDI driver for GPS NMEA streams.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-inovaplx
+Architecture: amd64
+Version: 1.4+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 54
+Depends: libc6 (>= 2.34), libcfitsio10t64 (>= 4.2.0~), libgcc-s1 (>= 3.0), libindi1, libinovasdk, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-inovaplx_1.4.ab20261202-r27_amd64.deb
+Size: 12508
+MD5sum: 2ae31221f659f6dda7ffba906b0b1975
+SHA1: 78eed9efa635bf9f700eb5d93ddac9e33bd83eae
+SHA256: c9f8f4a3da2f07bccacb312e550798c84d9c2caef9707c8f40efc982e6740471
+SHA512: a46a0a1aad5a470164ee6bebc78815a4e31494bc2552f1e578a09c0f2ef641c7bd71d609244fecff66a7100eae14271a85d4b628e1368e6535414639394d40ef
+Description: INDI iNova PLX Camera driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-inovaplx
+Architecture: arm64
+Version: 1.4+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 78
+Depends: libc6 (>= 2.34), libcfitsio10t64 (>= 4.2.0~), libgcc-s1 (>= 3.0), libindi1, libinovasdk, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-inovaplx_1.4.ab20261202-r27_arm64.deb
+Size: 11812
+MD5sum: d664760ff5046e972a9cc860568e3d9e
+SHA1: b083d23b583df6d3ef2e4e147e9c42c383c13705
+SHA256: 708f9e6ad98ba3c2ea95010ef7b9c4581d7bbdf28a0152651321920af1495ca3
+SHA512: db8bab54627ab271ea388657555df3c812579ba99bd1c96bf148616eb1093959e918d135b9c33e613412d797e5cf7b8c23a7b6a049b3bc58aafd5dce4580a229
+Description: INDI iNova PLX Camera driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-limesdr
+Architecture: amd64
+Version: 1.4+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 8
+Filename: pool/main/indi-limesdr_1.4.ab20261202-r27_amd64.deb
+Size: 1392
+MD5sum: 7a2252125059a5308daa2299ef5a34f4
+SHA1: a9de01669c73d6d9a4749c23c58152b768e94ce8
+SHA256: d34086ecd42175ef4377d2c27ec74ddc661b8dc896ccb845ebe1329537d4f447
+SHA512: b5319d9d0ce39d4b8cf6825aa16f8dca641f2a320313b78bef7c0861c689aa0f471374cc9ff623d4c00ce345d4fdffb5c09d7bf2ad106256f56f6855e38f4e87
+Description: INDI LimeSDR (LMS7) Receiver driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-limesdr
+Architecture: arm64
+Version: 1.4+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 8
+Filename: pool/main/indi-limesdr_1.4.ab20261202-r27_arm64.deb
+Size: 1392
+MD5sum: 621e84505bde9eabd43866acac79138b
+SHA1: 64a4f75c705b38d37a7ab870f4c244f5c42b8919
+SHA256: 1eb4180176b45caed19fb00dc2d68bc1db17aba511232301026b17aa8f8bf50e
+SHA512: 90178cc78914715f12cbc29db5cabc35056fa2ad7c222bf57a0aa5dc839dcc50d6c9b3970e72dbdadbcf65dcd8d79115629cf470c97a74627adec990623ee7ef
+Description: INDI LimeSDR (LMS7) Receiver driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-maxdomeii
+Architecture: amd64
+Version: 1.3+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>
+Original-Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 71
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-maxdomeii_1.3.ab20261202-r27_amd64.deb
+Size: 19324
+MD5sum: 9440824da4fd032361a50a39bed1ca67
+SHA1: 6c8a338dd52a6e398565deb506ed0f3dfbf4d684
+SHA256: 68fd039b3a2bcf1704bd09d4e848f096758e4f3873d7a9fa62a5fad4ca380949
+SHA512: e89e2cd5e06d24a1c753730695837b354c640124acb8d056eb4ace7ed9ee870e49a7403d443f1ef4d977296f3cf712a5546727dc175395d18508c06328438fcc
+Description: INDI driver for MaxDome II automatic observatory dome control system.
+ .
+ MaxDome II is a fully automatic observatory dome control system. Link your dome to a personal computer for complete automation including telescope slaving and shutter control. MaxDome works with a wide variety of commercial and custom-built domes.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-maxdomeii
+Architecture: arm64
+Version: 1.3+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>
+Original-Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 79
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-maxdomeii_1.3.ab20261202-r27_arm64.deb
+Size: 17684
+MD5sum: 229dcfa4091d79881610a678ab43bf94
+SHA1: 4e67794881eb81f376d1d2eeddb7b15888505e7c
+SHA256: 399828b75b889cdedc15b38a940259b0911344e6a6f71dc8edee4229d47b1122
+SHA512: 53af9d53271a905c4e4a244289cb317962f96658f13421163d1842f64a1ccd3be5b6d8ed2dafb0fbd2c3db8f2fcf99041f05f6e3cc935870b832da2c1ac76962
+Description: INDI driver for MaxDome II automatic observatory dome control system.
+ .
+ MaxDome II is a fully automatic observatory dome control system. Link your dome to a personal computer for complete automation including telescope slaving and shutter control. MaxDome works with a wide variety of commercial and custom-built domes.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-mgen
+Architecture: amd64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 95
+Depends: libc6 (>= 2.34), libftdi1-2 (>= 1.2), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2), libusb-1.0-0 (>= 2:1.0.8)
+Filename: pool/main/indi-mgen_0.1.ab20261202-r27_amd64.deb
+Size: 27032
+MD5sum: 9920e0d4a70e1dee92b640ba2eaf6f10
+SHA1: 74ad76988bc6d1109ac4a6f74bff72ec7096bb67
+SHA256: c79021f0f4e290b8f23166c667f3a64dbedbbbc2dcd6f16348a5d6468644ad98
+SHA512: 986ab4507940dbf37dbf172a8034fda75559652edc4a34c3147142c96a2209b09e9ae2594bdeef722b3edce35902c1826559fabd3f3423ca8ca9293fa241c09b
+Description: INDI driver for Lacerta MGen Autoguider.
+ .
+ This is an INDI driver for Lacerta MGen Autoguider.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-mgen
+Architecture: arm64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 143
+Depends: libc6 (>= 2.34), libftdi1-2 (>= 1.2), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2), libusb-1.0-0 (>= 2:1.0.8)
+Filename: pool/main/indi-mgen_0.1.ab20261202-r27_arm64.deb
+Size: 25456
+MD5sum: 3af5edceadeb227b280119650aecd3bf
+SHA1: fe97b2c244ceb3005285d6e7b74df3229594f11f
+SHA256: d8c7a328daa17fdc075f6a9bbe19ec6ac1ac49781d504b8635e910557b0a46a6
+SHA512: 05e43dc27359d18f8c6464cd6d5abc94dd5c681a62b483fe46807fbebc97fc5dd2593b13dccb8a2b973c54dac515d0652e03cbd3bf74193ac916dda2e4d96809
+Description: INDI driver for Lacerta MGen Autoguider.
+ .
+ This is an INDI driver for Lacerta MGen Autoguider.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-mi
+Architecture: amd64
+Version: 2.2+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 114
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libmicam
+Filename: pool/main/indi-mi_2.2.ab20261202-r27_amd64.deb
+Size: 26648
+MD5sum: b47faa92fc28a3bbe62685c5b0e72955
+SHA1: cf43611686cfefccd889c38aa2ca426186386d8b
+SHA256: 3ded8a4c436840a22f81824e6f8748697d23938d95855f5bf719f28305d56e27
+SHA512: 0afd10bfdc57fcf1264e41457dae3316e0908f04a184da4d7819eccc6d42657daa57a501993e81d8b2631868038307bb9bc93361d5c3ec42c87ac403c92f3493
+Description: INDI Moravian CCD Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-mi
+Architecture: arm64
+Version: 2.2+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 150
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libmicam
+Filename: pool/main/indi-mi_2.2.ab20261202-r27_arm64.deb
+Size: 24452
+MD5sum: af83bd468173aaa4d6f0fc417eb23337
+SHA1: 879c9008ed85f1d476749765c69fe08bd066c099
+SHA256: 08ab20932e63406bef93a8c3dcd08129c2afd72a75068601bfca490a02b5984b
+SHA512: d29d5850c62f81c3e5ce50b260e6e8b8cf9718368c7c02be790267841a2f5a632cfad9631ddd0c6d247ccbc1a98378c2d2bdcab2c801e4b42f58b6dd04ce35db
+Description: INDI Moravian CCD Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-nexdome
+Architecture: amd64
+Version: 1.5+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>
+Original-Maintainer: Gerry Rozema <gerryr@rozeware.com>
+Installed-Size: 243
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-nexdome_1.5.ab20261202-r27_amd64.deb
+Size: 74584
+MD5sum: d27ed070acda71706b67ac48822cb919
+SHA1: 2ea8ce7ad81f1a669e5f082e755e35579c7005b9
+SHA256: 85b60a50ad14a7d92c4f30fc2f0803622ff4932830b17fda2fecbc62776e2635
+SHA512: b8e4e3876e06184de74213a66f2ab1000d2407301104c8d3bfb113698a939cbd48524a7880b2a0d4fa357b1a117d8de217a8edb85aadf30e54bda26a7f4019f4
+Description: INDI driver for NexDome.
+ .
+ NexDome is a 2.4m personal observatory dome with optional automation controls
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-nexdome
+Architecture: arm64
+Version: 1.5+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>
+Original-Maintainer: Gerry Rozema <gerryr@rozeware.com>
+Installed-Size: 271
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-nexdome_1.5.ab20261202-r27_arm64.deb
+Size: 68288
+MD5sum: 682e03b8c6ca1b9d6f7d624340cb32ef
+SHA1: b3fbd243ab3c87b8637dc7d92f04b8b35d275fb3
+SHA256: de6b366f1d01f9187afb3cc3d6dc1530f3aa6a6687aea916e2e3568327713367
+SHA512: b3be6c7e59d52d3938702b6347600f927a64f54fcdf1b95c4dfdd93e4b4f1f290629ed5a89a1faaed696190bcbfb94c349bfa215a6d1f2080da9d4c52fe730c0
+Description: INDI driver for NexDome.
+ .
+ NexDome is a 2.4m personal observatory dome with optional automation controls
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-nightscape
+Architecture: amd64
+Version: 1.0.6+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 87
+Depends: libc6 (>= 2.38), libftdi1-2 (>= 1.2), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 12), libftdi1
+Filename: pool/main/indi-nightscape_1.0.6.ab20261202-r27_amd64.deb
+Size: 24284
+MD5sum: 2dcaef7df48935f0be811ea1c7023bb8
+SHA1: 4737c65402d899e372c8162bb555bdb4a271fae0
+SHA256: 8a8d1499cc0a08e76d1e4272c2638f54b875df0a6c7d27af8bffb86177e3c78a
+SHA512: a800b9b80d1cbf853d49e8b15645fc6ff4e2e10409a93169969c10503f7ff85a18641e02c316f8045d13cb02798e5b199751755c3fd38748b0d0f37861320d91
+Description: INDI Driver for Celestron Nightscape 8300
+ Driver for Celestron Nightscape 8300.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-nightscape
+Architecture: arm64
+Version: 1.0.6+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 147
+Depends: libc6 (>= 2.38), libftdi1-2 (>= 1.2), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 12), libftdi1
+Filename: pool/main/indi-nightscape_1.0.6.ab20261202-r27_arm64.deb
+Size: 23704
+MD5sum: 9ba952d897a1b5cf83696feec2d4e756
+SHA1: d1663599ab603de45da211a2d17158ae462e2aea
+SHA256: f8c2a313a7b27c8e5e3ab2668f71944cc37490bd8e2c6cfa404b7da213a6fe77
+SHA512: 68bf42811890d2a46712f88bdc2f62b87c1d0f2e4f25d4f1520b69425031e54fdb9dd3ae8de4884b76415dceba69a2796761b88af061e00517e6b9fbbaa3da00
+Description: INDI Driver for Celestron Nightscape 8300
+ Driver for Celestron Nightscape 8300.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-nut
+Architecture: amd64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Rick Bassham <brodrick.bassham@gmail.com>
+Installed-Size: 38
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnutclient2t64 (= 2.8.1-5+deb13u1), libstdc++6 (>= 5.2)
+Filename: pool/main/indi-nut_1.0.ab20261202-r27_amd64.deb
+Size: 8532
+MD5sum: eae235988da88e5a5df68fffa98d396b
+SHA1: 6404022bbca92cafb0ceb4a4c8c5a5f59d135535
+SHA256: 46f78408a9217872288d844b2e54aa8f1ae80d1ca5b258f54697c576dcbc8632
+SHA512: 12fe002af074615897df6d18698a891c31b4adbe72643878e26df7c9dca5379abe7486e924411accabf2f09970b82426292c5d6048431e40c0dbaa18643a74cf
+Description: INDI driver for a NUT UPS
+
+Package: indi-nut
+Architecture: arm64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Rick Bassham <brodrick.bassham@gmail.com>
+Installed-Size: 78
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnutclient2t64 (= 2.8.1-5+deb13u1), libstdc++6 (>= 5.2)
+Filename: pool/main/indi-nut_1.0.ab20261202-r27_arm64.deb
+Size: 8304
+MD5sum: f47849fcb153b8da67afc0c59e141fcc
+SHA1: 5428768ce9dda93615464534a31367db59d077b4
+SHA256: 2cd167229f72956f1c3c4fa2bc9328842fd14ea8f958a485cecfa5a369dc36ca
+SHA512: f43abd3ffdd15af10c51b4194a7cf352be47c77ac4a67ec69579857ef8b9e913af74c4412d49d75a62a734fb9e39b63a9db128e6495c9194c7b642b9d7df2577
+Description: INDI driver for a NUT UPS
+
+Package: indi-ocs
+Architecture: amd64
+Version: 1.7+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ed Lee <ed@thefamilee.co.uk>
+Installed-Size: 130
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-ocs_1.7.ab20261202-r27_amd64.deb
+Size: 38084
+MD5sum: 0b1bfaa4f050cb25af66d321303a5eda
+SHA1: 307c516cc31aaaf411d40e402cb6cbb5720b0ae8
+SHA256: abe9d25e86d10ffec32dd92f373bcbe3a7439cccff955b1f3be05e609bc7db55
+SHA512: d290d402e907c7aca965b20c2bd48cb7d8cd173c5bd67aec6133245b40aa5d2613bcd497d60f392d6e1f23c6d0a57a6d335ef29871a43b33a8817b429841de7a
+Description: INDI driver for an Observatory Control System (OCS)
+
+Package: indi-ocs
+Architecture: arm64
+Version: 1.7+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ed Lee <ed@thefamilee.co.uk>
+Installed-Size: 142
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-ocs_1.7.ab20261202-r27_arm64.deb
+Size: 34260
+MD5sum: 7a7bc3dd11b467f305f4afc263b5e162
+SHA1: 8721001c64a5c399bbd1585afc9318a2b2d327f6
+SHA256: bc6460db4178adfbdf194b9edb43ab22f1a5844fa332a8e32ad50d52a96a41f3
+SHA512: fcf4d4035d0e45e7ded92679a6144416cefeb2ac89dcb37f8ea415d6b650e507b9a841dd331d4a48e1fd03cb95cf274051fb97c6449bb66e1bcff9a27b71e85d
+Description: INDI driver for an Observatory Control System (OCS)
+
+Package: indi-openogma
+Architecture: amd64
+Version: 1.2+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 95
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-openogma_1.2.ab20261202-r27_amd64.deb
+Size: 28208
+MD5sum: 7cfecdc18efe076fe990c0883a91eef3
+SHA1: a4b81a5fe7267ed61186a0ec9dce130d8f0d34d0
+SHA256: 358fc04a2acf39458068c3b8081af401a2d96e01f5a3fce23c3e7608a5c1d8fc
+SHA512: 9747d7de6df73a042840f17a25fbb13dd3b468ac897543d6eb4b01bbb59e5250ec2b37021c98a1f50a35cdbb8f3524fe7718169e5f49320c5f4d2211c76cedbe
+Description: INDI driver for OpenOgma cameras
+ INDI driver for OpenOgma cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-openogma
+Architecture: arm64
+Version: 1.2+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 147
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-openogma_1.2.ab20261202-r27_arm64.deb
+Size: 25320
+MD5sum: ff9f5e89decfbbf269bf20cd492b0537
+SHA1: bda920d1f40a5bd2ff23902cbd2faa008514c227
+SHA256: 33597eca0f40a8ef49e601b80cde63976bedf8dea43e7dcc55945c6919f98ef0
+SHA512: d454c4da2b3b0beabbe4231967f590c0aafe3ee4f42871721b659225f8df9171d2e2b078b55fc2f98cea56a019750c774f3a55021155d848dbd8e58959f9104e
+Description: INDI driver for OpenOgma cameras
+ INDI driver for OpenOgma cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-orion-ssg3
+Architecture: amd64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ben Gilsrud <bgilsrud@gmail.com>
+Installed-Size: 71
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.8)
+Conflicts: indi-orion-ssg3cam
+Replaces: indi-orion-ssg3cam
+Filename: pool/main/indi-orion-ssg3_0.1.ab20261202-r27_amd64.deb
+Size: 17632
+MD5sum: 6bf2cc400dadc4c52bd8afcc54f9addb
+SHA1: 176a01e21fe40faa703072186b9f79416784b4a6
+SHA256: 7702cbb9df63b113bf699c9b79e2e2aeb4a694a35e6acd1fc57bbbce69a327b6
+SHA512: daa494c99262ea96e00b591004b33f4b81c324646fc1082415fee6a622eda61ce590f01e5498c6de3d5a67a35a0fa5c23efac42d4f56dffd196ae146f64dc948
+Description: INDI Driver for Orion StarShoot G3 and G4 cameras
+ Driver for Orion Starshoot G3 and G4 cameras
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-orion-ssg3
+Architecture: arm64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ben Gilsrud <bgilsrud@gmail.com>
+Installed-Size: 83
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.8)
+Conflicts: indi-orion-ssg3cam
+Replaces: indi-orion-ssg3cam
+Filename: pool/main/indi-orion-ssg3_0.1.ab20261202-r27_arm64.deb
+Size: 17108
+MD5sum: bc16d9da30cb17c8119e65eafba0e433
+SHA1: f51ea194d7254ba20a271f6533fce594cc92cfee
+SHA256: 20d0211d19b7564357c4639fd8c94813767d663d98469e835eacce4ebf58486f
+SHA512: d29591c168a3333efc21d40c16b1f6afa58c029fe1fcb42b60f3628903dc042de3f40fb5aec9169397cf6f8ccdb481923de124d22a49c36ab83ce2fd4205ffee
+Description: INDI Driver for Orion StarShoot G3 and G4 cameras
+ Driver for Orion Starshoot G3 and G4 cameras
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-pentax
+Architecture: amd64
+Version: 1.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Karl Rees <indidev@karlrees.com>
+Installed-Size: 344
+Depends: libc6 (>= 2.38), libcfitsio10t64 (>= 4.2.0~), libgcc-s1 (>= 3.0), libindi1, libjpeg62-turbo (>= 1.3.1), libpktriggercord, libraw23t64 (>= 0.21.1), libstdc++6 (>= 11), libricohcamerasdk
+Filename: pool/main/indi-pentax_1.1.ab20261202-r27_amd64.deb
+Size: 102468
+MD5sum: 40ba12d9d3c33a8091b2a488c10adab7
+SHA1: 9990c1ce62bda0c2ca4502eaf46f57a61b03d903
+SHA256: c2c6de0fc3aea9271a10aa21f122a8ed23f2a67f3eed714c0ccfe81a93f789a5
+SHA512: 88e6fe0dfcc0692f4cfac5302ba33740828e9c88026f6f499be00f753755b9e8186ccebd11ce1b7f6111afe44d27760c954416ac847ad26c48e87b8b00684b2e
+Description: INDI Pentax driver.
+ Driver for Pentax DSLR cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-pentax
+Architecture: arm64
+Version: 1.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Karl Rees <indidev@karlrees.com>
+Installed-Size: 272
+Depends: libc6 (>= 2.38), libcfitsio10t64 (>= 4.2.0~), libgcc-s1 (>= 3.0), libindi1, libjpeg62-turbo (>= 1.3.1), libpktriggercord, libraw23t64 (>= 0.21.1), libstdc++6 (>= 11)
+Filename: pool/main/indi-pentax_1.1.ab20261202-r27_arm64.deb
+Size: 71920
+MD5sum: f0b4f9c0180b8d39af30ef45f171b28c
+SHA1: fbc9ca235bfa0bfbf904ac90493376411182597c
+SHA256: d931a19f1bd7308554221fcbe2dd2dc9a431768dcf9eab7e37b5840814dcb884
+SHA512: a121c08f19fd8e239201588092a2c97a6b6d8ac762d0a047341b6471aacf49f9cbd51dd87bcb0d36097db51d2334d86c9cde6b22f51e4d74aa25045c294ff151
+Description: INDI Pentax driver.
+ Driver for Pentax DSLR cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-playerone
+Architecture: amd64
+Version: 1.26+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 401
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libplayerone, libstdc++6 (>= 11)
+Filename: pool/main/indi-playerone_1.26.ab20261202-r27_amd64.deb
+Size: 97072
+MD5sum: 0b156763c50a5431943774ae61393e5e
+SHA1: 5063100b4faf67e79e0e23e2d21bea23976299cf
+SHA256: bbe2c295f5dffce72ee89f8584588f98ffc4ab0caedcc80858e30d556632177c
+SHA512: 3f762a69306f3582be1acef8e6fdd99ad3ce0e7a9295f5e36422f6a964b8b4080a1365807cd7a7bf00994aa11047fd988cf757559f864aa4871f9a3fb2d27c68
+Description: INDI Driver for Playerone based cameras
+ Driver for Playerone based cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-playerone
+Architecture: arm64
+Version: 1.26+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 541
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libplayerone, libstdc++6 (>= 11)
+Filename: pool/main/indi-playerone_1.26.ab20261202-r27_arm64.deb
+Size: 84448
+MD5sum: 2aa1664e26ead932e81383719af50f81
+SHA1: 88ff8fd2681d315c3cdf1c614fcc21a3e74559cb
+SHA256: dacaae86f445095c405f27cc3767f7e30b8b55f1995fdfa6380b9b5faabc6ae7
+SHA512: cb103297deec36ca90d84f8e617ef227ee1e8a517230c4d229bbfed7b8e367abd00664501a376b0c260e22ff8fbebd44c9421dd748b0b3c8648c051e3211d5a9
+Description: INDI Driver for Playerone based cameras
+ Driver for Playerone based cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-qhy
+Architecture: amd64
+Version: 2.7+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 414
+Depends: libc6 (>= 2.38), libcfitsio10t64 (>= 4.2.0~), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libqhy, libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.8)
+Filename: pool/main/indi-qhy_2.7.ab20261202-r27_amd64.deb
+Size: 120568
+MD5sum: f95daae92b0ad205272f522868bc0ef1
+SHA1: f0f4bc4b424c50d451a377a281a42bb8ae708f21
+SHA256: 5d9169b5f3d35569f88bb5dc67fc9ecebd4b65f51365488bac4e2920a8a99ef2
+SHA512: 899e71353430df7baf4a6b3cc135d46fc0d210c33f4f53d76b7844d7723ea90984f3ffa97c817925c394233f20ccf86ed49eff3ce5ed470d410de3d85817a1c0
+Description: INDI QHY Driver. This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-qhy
+Architecture: arm64
+Version: 2.7+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 602
+Depends: libc6 (>= 2.38), libcfitsio10t64 (>= 4.2.0~), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libqhy, libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.8)
+Filename: pool/main/indi-qhy_2.7.ab20261202-r27_arm64.deb
+Size: 108168
+MD5sum: 809c8fc9e56a3972b000d15623d6f545
+SHA1: f5e1c8d2d78810d41c35f74f387c8b41fde82c29
+SHA256: d679f522ac50898d47c107be38ee73ac5a3007a3909a88527619dca3a5e91b7c
+SHA512: a3d6f2de229c658e9968ce087cdc284c7646a75273c3a41dc6cdcf9800ad1ba7b13aa6eb077434be8caace5d18aebbe9d9cc50d0ca36c752662e4637c0cc59cf
+Description: INDI QHY Driver. This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-qsi
+Architecture: amd64
+Version: 0.9+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 86
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libqsi7, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-qsi_0.9.ab20261202-r27_amd64.deb
+Size: 24672
+MD5sum: e0eb00f30766b1eef59f5a771f9de7ee
+SHA1: 5b5fae073552448c0b299a41c39e9671a0783e21
+SHA256: b96428f73a977d9dc4db99397cbe430e8ece5e954e8553727c394c67bb4390f6
+SHA512: 93833e0e860f5f1011809eccf2f36129c68e43c7c0f3c3f213ca017fe459a0e7a2fdde933941cefc349d2a4712ef87310e7ba8152890613c7fb0a2bfff5fd3d6
+Description: INDI QSI CCD Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-qsi
+Architecture: arm64
+Version: 0.9+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 146
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libqsi7, libstdc++6 (>= 13.1)
+Filename: pool/main/indi-qsi_0.9.ab20261202-r27_arm64.deb
+Size: 21700
+MD5sum: 91fb47884b25e3b05e44ed68818aad3f
+SHA1: aea98e2b9bca966a5c6b86de8791c7d1f18a6b5b
+SHA256: 929f0cae991ebde66e6d3d332496939181650b228db3d0b8f9e27630bc975827
+SHA512: f138cf8e2bc322830bde44ad8af7cc6185f48008cc305768fd400c1b10dcfcebe1db0eea12a883c196adc9b08449cb19558cbc6b859f8f15ad71ac8fcc18d055
+Description: INDI QSI CCD Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-rolloffino
+Architecture: amd64
+Version: 1.3+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 227
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-rolloffino_1.3.ab20261202-r27_amd64.deb
+Size: 65652
+MD5sum: a950ebb7740586506e67fe9b92b92eb3
+SHA1: 46674365c0a1a2f7ce9e3bff6a1328f12695ebb4
+SHA256: 96dfe836d66d01e8b98f0fd46d25e0cf5a9ffef2bc4e09b3e1e1150018bbfce9
+SHA512: 3ed6a8458bda33aa6ee004499f3136474f68572402d662dac096df5b915ee88f85709bb9684701fc458ebc88d35782da5d8d50bd5f0c86a73b47e28f87abdf7c
+Description: INDI driver for Arduino-based roll off constroller.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-rolloffino
+Architecture: arm64
+Version: 1.3+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 271
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-rolloffino_1.3.ab20261202-r27_arm64.deb
+Size: 60832
+MD5sum: 579208df99bc9eb7a68cad402db7d56a
+SHA1: 0f2e0442fe3e2cb371550031715291681a12217b
+SHA256: 085208f4c36a02a310e2a14a7993e30ec30d7491478eb3be4c6a5bda7eb3a7d1
+SHA512: 620c8736de025247b7804134ff2a597c6ed395569059d5b06deaa53398c288d96250bf9a72fa61d410b8c275843a673cc28b5d7b278f0f989ee73e8ee6eb3ae7
+Description: INDI driver for Arduino-based roll off constroller.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-rtklib
+Architecture: amd64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 43
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2), rtklib
+Filename: pool/main/indi-rtklib_1.0.ab20261202-r27_amd64.deb
+Size: 10164
+MD5sum: bf81c0f238185dc3a31990ac506643dd
+SHA1: f4f7743298d654bd0e0364e07e57d404117f835f
+SHA256: b8b8d59c8f6e5255874e80a50673a4f45758fd9a8bb3ec59c6155594d5fc13d4
+SHA512: 42ad69b171429c9e82ff929d0eea3b44e87b4b860b068ec96f3a0e70fb03228dbe61fa8abee85a2debb2ebb761f2644cd75323e2ac81969e87682af568979b34
+Description: Precise positioning for INDI
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-rtklib
+Architecture: arm64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 79
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2), rtklib
+Filename: pool/main/indi-rtklib_1.0.ab20261202-r27_arm64.deb
+Size: 9824
+MD5sum: 7288cde5da73af2bf0893e3eeb674a80
+SHA1: e155f1dd7855a6f39ed93c10f7a787c7c9a62189
+SHA256: c0cc0a890a690a559ad9f2ed5b3efdacbae1b18836e7b5981571e277ebe03bb7
+SHA512: d73d672fc22a4f51a75fdc2ecc4b55a34c7a69cf79ef552c87ac0decae35b086723df259c454c8d59c505db8573897ba316a048a712e7cee8033a246f69c8ece
+Description: Precise positioning for INDI
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-sbig
+Architecture: amd64
+Version: 2.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>
+Original-Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 123
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libsbig, libstdc++6 (>= 11)
+Filename: pool/main/indi-sbig_2.1.ab20261202-r27_amd64.deb
+Size: 36496
+MD5sum: 06d3bf5d688823a7afeba7f3e3ddb671
+SHA1: 12826ff1f7ccaed09fa2e409499bc5dbf35cb7b8
+SHA256: f325434131d67c623487fa2ba672f11ce256a2d1cc1a43a09d7e0f419040de8b
+SHA512: 8d47d88f0351a9636814b919ce7b9eb5281b54ffd62595727db160081d4cf1a81563df50f21a91958483d479a14429b7a649edc4c4abad457306268c3581a044
+Description: INDI SBIG Santa Barbra Instrument Group CCD Driver
+ Driver for INDI SBIG Santa Barbra Instrument Group CCD.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-sbig
+Architecture: arm64
+Version: 2.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>
+Original-Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 143
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libsbig, libstdc++6 (>= 11)
+Filename: pool/main/indi-sbig_2.1.ab20261202-r27_arm64.deb
+Size: 34612
+MD5sum: c75a3a16c2a6d9851e14ab178baa4fd5
+SHA1: 8b08ce3dd2782c9ebbab3ba82c5eb523b3b55a2a
+SHA256: 89c2d7462c64dead9da3f6bdb5629f42de133d8a810d7c69278839bf64171efc
+SHA512: 68bc9299701e1d07f1709b4e414f9acdddaf8423ba7f1038217af53e4b89a4cff814c43f3411b778893445ede619363fbe6073fa9ea10d8b675ba7928903a517
+Description: INDI SBIG Santa Barbra Instrument Group CCD Driver
+ Driver for INDI SBIG Santa Barbra Instrument Group CCD.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-scopelink
+Architecture: amd64
+Version: 1.4+ab20261202-r27
+Priority: optional
+Section: science
+Maintainer: Bence Toth <bence.toth@astrolabs.hu>
+Installed-Size: 1152
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-scopelink_1.4.ab20261202-r27_amd64.deb
+Size: 252916
+MD5sum: 8273bf14a525e63ef0a06e28dd6ab472
+SHA1: c1437578893a33ea119d6e3d4347fa777dabe18c
+SHA256: 7700b66f02c9f918cb6e3c7a2ee90c151720eb3af3591e26eb3143c56ab5ecc2
+SHA512: efca4d8e94158fc9c3f8ae09352cc151b2180e8d006bac01e6a1d8e1283a893d4ed4220b56757aaa3e875e3534f13043bb1810710c6145f354ede2a336d1c11e
+Homepage: https://www.astrolabs.hu/
+Description: INDI driver for the Astrolabs ScopeLink telescope controller
+ ScopeLink drives a focuser, a rotator, a telescope front flap, a flat panel,
+ two mirror fans and, depending on the hardware generation, two auxiliary
+ power outputs and a powered USB hub, all over one USB connection.
+ .
+ The driver publishes the controller as a single INDI device carrying the
+ focuser, rotator, dust cap and light box interfaces, so that any INDI client
+ such as KStars can run autofocus, rotate the field, open and close the flap
+ and take flat frames. Which motor does which job is the controller's own
+ setting, and the driver offers a device only where a motor is assigned to it
+ and calibrated for it.
+ .
+ The controller's configuration, fault store and motor calibration are readable
+ and writable from the driver, and its firmware can be replaced over the same
+ serial port, which needs no DFU mode and no privileges beyond access to the
+ port itself.
+ .
+ A simulation mode and a pseudo terminal simulator are included, so the driver
+ can be tried without a controller attached.
+
+Package: indi-scopelink
+Architecture: arm64
+Version: 1.4+ab20261202-r27
+Priority: optional
+Section: science
+Maintainer: Bence Toth <bence.toth@astrolabs.hu>
+Installed-Size: 1128
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-scopelink_1.4.ab20261202-r27_arm64.deb
+Size: 216440
+MD5sum: b0eb596a0ac8904078bd3374a270fc3f
+SHA1: 792c89fa282bb0e4fa52172c7a10da3bf594720d
+SHA256: 0cd8bc4217824bb00c2962603f58c00898f407bf2ab0c25e831bd87c68daf5ef
+SHA512: fd205b99ea9220d7e83dc340f3c245e62c567e2db9bbb70dc58f9775d58a5b9dea9e3b297f69d5d1a5eb0f63223db89c5dd677fb5318311cd9732bb054bef0f7
+Homepage: https://www.astrolabs.hu/
+Description: INDI driver for the Astrolabs ScopeLink telescope controller
+ ScopeLink drives a focuser, a rotator, a telescope front flap, a flat panel,
+ two mirror fans and, depending on the hardware generation, two auxiliary
+ power outputs and a powered USB hub, all over one USB connection.
+ .
+ The driver publishes the controller as a single INDI device carrying the
+ focuser, rotator, dust cap and light box interfaces, so that any INDI client
+ such as KStars can run autofocus, rotate the field, open and close the flap
+ and take flat frames. Which motor does which job is the controller's own
+ setting, and the driver offers a device only where a motor is assigned to it
+ and calibrated for it.
+ .
+ The controller's configuration, fault store and motor calibration are readable
+ and writable from the driver, and its firmware can be replaced over the same
+ serial port, which needs no DFU mode and no privileges beyond access to the
+ port itself.
+ .
+ A simulation mode and a pseudo terminal simulator are included, so the driver
+ can be tried without a controller attached.
+
+Package: indi-shelyak
+Architecture: amd64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 81
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-shelyak_1.0.ab20261202-r27_amd64.deb
+Size: 17496
+MD5sum: a31affd78c8153f96448adb55bcb682c
+SHA1: 0243ae35c3f679bf2c9374e8ca66fef04ed0db2a
+SHA256: 88c6950f9a12d944c94c5fe1125a67e5d6b0e935e57b09ad9000eb50e16d827f
+SHA512: 6bacb618ee04708930aa3eadf8f6ee68b9e6592d366fab8d117b38ee71683dbaeacbcf42d9194f0d02c7384e9dc4a1200a6d6b894560bb3d695a6ab5ff0f1429
+Description: INDI Shelyak and Alpy Spectrograph Drivers.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-shelyak
+Architecture: arm64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 145
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-shelyak_1.0.ab20261202-r27_arm64.deb
+Size: 16480
+MD5sum: 6e759b4e2444770bf8b2bd2cc401584e
+SHA1: 2befef4e8fdd617d720ecf09e58fea429e9dcd1f
+SHA256: 99a3370537db7ef0aa087e14c859ffbca378edb0ce77a8c80a6a6277ac744cf1
+SHA512: 5f731d51181af02e30520d0132d6573a3bfac9f398a5615280713887160283d76fdd94944b142cb15d082ece1d1970a5e276e5c330dae4ad9069e8bff21f93d3
+Description: INDI Shelyak and Alpy Spectrograph Drivers.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-starbook-ten
+Architecture: amd64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 471
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 14), zlib1g
+Filename: pool/main/indi-starbook-ten_0.1.ab20261202-r27_amd64.deb
+Size: 142664
+MD5sum: cafe12733c548e2442f5211f3ac3f720
+SHA1: 1465f4e753ec25b1bf39eed83444b6190e316237
+SHA256: 0453d14b9e0e782b2d725aa635c02bb01bcaf33cb7830308d44be546cd313b36
+SHA512: 3d34eeb28e518920fb632f43f0f6bddbf4e6ff515666acec60a46d9312088fcb0f43566da233483d3e21c3f143f70c7ac232b13e548db6183007e692aa67c1ca
+Description: INDI Starbook Ten Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+ This INDI driver controls Vixen Starbook Ten telescope controllers through an HTTP link.
+
+Package: indi-starbook-ten
+Architecture: arm64
+Version: 0.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 463
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 14), zlib1g
+Filename: pool/main/indi-starbook-ten_0.1.ab20261202-r27_arm64.deb
+Size: 126792
+MD5sum: 2b2ab0392f52a611936f398fc0cf5247
+SHA1: ce798cad4e683f110732f227d5ad356fdf19fc8b
+SHA256: c432d737ddd140eb933a41cca7408ecab7267941a42e1208d6209c19073b7bdd
+SHA512: 1af65e710dde90d3b455825c2f413e765c3cda95899be143baf9dd5743ee4d6870dd7aff63cb22dd183e96fb157be455ce3c587dc3406dc8249a8d7aa6e737b2
+Description: INDI Starbook Ten Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+ This INDI driver controls Vixen Starbook Ten telescope controllers through an HTTP link.
+
+Package: indi-starbook
+Architecture: amd64
+Version: 0.8+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 267
+Depends: libc6 (>= 2.38), libcurl3t64-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 13.1)
+Filename: pool/main/indi-starbook_0.8.ab20261202-r27_amd64.deb
+Size: 79528
+MD5sum: f6121d60abf53ef8eda2b9b487d98ef6
+SHA1: 1c770c240cb72ccd15af9d653cac19328c6dd6b9
+SHA256: c5d2a3eb495c7034d366bad06e98679d47a5b35f95072b36aac0c48e97865907
+SHA512: 25a695ce38f1e79504596e7c7fe9b7d3c34ba89591a260635c2335c1894da9f3167680236fd3d32199fc198d695f463b623e584ab620770c1e2de53b2f17b895
+Description: INDI Starbook Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+ This INDI driver controls Vixen Starbook telescope controllers. This driver aims for compatibility with first generation Starbook.
+
+Package: indi-starbook
+Architecture: arm64
+Version: 0.8+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 271
+Depends: libc6 (>= 2.38), libcurl3t64-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libindi1, libnova-0.16-0t64 (>= 0.16), libstdc++6 (>= 13.1)
+Filename: pool/main/indi-starbook_0.8.ab20261202-r27_arm64.deb
+Size: 72268
+MD5sum: 470416e30f6347fbd75833a94b3e3c56
+SHA1: 00bdcaf702cc7517a01b13a579b3b5e9e78490be
+SHA256: 421806dcdd67606527833151ba3921a901084cb4dbae6161c1af25b95fc12043
+SHA512: 4434a00b0a30b9d320c56fac195b704fee3fdaa203d2dca479bdbb4de621b85ac1fa1dee420a6d4f7df52d07703b1ac3ea6a93e9f507c71b0739b12935296218
+Description: INDI Starbook Driver.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+ This INDI driver controls Vixen Starbook telescope controllers. This driver aims for compatibility with first generation Starbook.
+
+Package: indi-svbony
+Architecture: amd64
+Version: 1.4.2+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Blaise-Florentin Collin <thx8411@yahoo.fr>
+Installed-Size: 187
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libusb-1.0-0 (>= 2:1.0.8), libsvbony
+Filename: pool/main/indi-svbony_1.4.2.ab20261202-r27_amd64.deb
+Size: 60464
+MD5sum: 8b2c163b83f5e101b652bda9c3b40305
+SHA1: 9fffbdfd000122cc73b30bc68b2a76b71bc81338
+SHA256: 5c18040ca677e2e1236681a43fa5686e1c2dc0d81c43ec4d8390d82b6d604c94
+SHA512: 40de0535497a24ea4028435760050d10d9e985e98bcba0e3c9163965b9c09eaf146644d2d41db213238713bd7833a5c3097c003296bbaeb2131330ccf91d8bce
+Description: INDI driver for the SVBONY Camera
+
+Package: indi-svbony
+Architecture: arm64
+Version: 1.4.2+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Blaise-Florentin Collin <thx8411@yahoo.fr>
+Installed-Size: 275
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libsvbony
+Filename: pool/main/indi-svbony_1.4.2.ab20261202-r27_arm64.deb
+Size: 53448
+MD5sum: 828d8371ed1fc09f65aa1465b92b222e
+SHA1: 0626b2e286d4a64ebd04a5347401a7f1a5e8f437
+SHA256: 075415cb378f6480e0f6034b83b425e38c65b9868112528e89f0fece155ff95a
+SHA512: a52091773e73e877508659340f18f905b23e5ab13545e32d702a8883392ad1fe28cb848cc9dac647552f33e64ef6c4e238be1805733613dc3ca33e41a39bf0e6
+Description: INDI driver for the SVBONY Camera
+
+Package: indi-sx
+Architecture: amd64
+Version: 1.16+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 166
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.9)
+Conflicts: firmware-ccd
+Replaces: firmware-ccd
+Filename: pool/main/indi-sx_1.16.ab20261202-r27_amd64.deb
+Size: 32900
+MD5sum: 748353b47e186815ce01d52316909a31
+SHA1: 1f92720f32089e175c55d120465973e143fc0865
+SHA256: 29fd79fed90c982843b02f7484243c0963eb0ac83bac61cbb7f768bfd9a2b062
+SHA512: 4de08b6668fba370590b417de7455364e47be006d6f9eed00a27c9f582573f3df1104856a2f72e568fc7aa21e014bb8ed2f222c5b846c5a55712397b2cb90b38
+Description: INDI Starlight Xpress CCD and Filter Wheel driver.
+ Driver for Startlight XPress CCD and Filter Wheel.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-sx
+Architecture: arm64
+Version: 1.16+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 285
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.9)
+Conflicts: firmware-ccd
+Replaces: firmware-ccd
+Filename: pool/main/indi-sx_1.16.ab20261202-r27_arm64.deb
+Size: 31840
+MD5sum: 4b330bc54121e2a5ba39cee59c032040
+SHA1: 120023b3fc7586e409e4be16073557391cdd60de
+SHA256: 63a0ff6c27791db0a24ccc2af643782ed7da255fd3858e584129ca3335a880bb
+SHA512: 5ecc0732b6adb53444c447d68c736858fcc5b67cc1783191548143df589976332c524ae8ea13f6dbb22cbcc0c5843169aa662f81392ad6aa667582db6f0b4636
+Description: INDI Starlight Xpress CCD and Filter Wheel driver.
+ Driver for Startlight XPress CCD and Filter Wheel.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-talon6
+Architecture: amd64
+Version: 2.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>
+Original-Maintainer: Ferrante Enriques <ferrante.enriques@gmail.com>
+Installed-Size: 58
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-talon6_2.0.ab20261202-r27_amd64.deb
+Size: 16736
+MD5sum: f1b81205106e2aa0e51f3b0c160bc140
+SHA1: c6d01eacfb40316831f6b11659a3eeeaca9863eb
+SHA256: 460a7cb9c1625d460ee954fc8d0b7b003289b862a9f157fae4e0d31af6ba1366
+SHA512: 8dfb6a5434e6db29b338e3f63a8887956201df97ce12fac5214ac091f22f1de98625fdae709e577cd65c949f37f107f9cba7c6db0187162ff07afaa1413dcb99
+Description: INDI driver for Talon6 Roll Off Roof.
+ .
+ Talon6 is a control system for obersvatory automation
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-talon6
+Architecture: arm64
+Version: 2.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>
+Original-Maintainer: Ferrante Enriques <ferrante.enriques@gmail.com>
+Installed-Size: 78
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 5.2)
+Filename: pool/main/indi-talon6_2.0.ab20261202-r27_arm64.deb
+Size: 15488
+MD5sum: 80ed476a93e2a9dc0a1a7196a1d4fc0b
+SHA1: 8ecc19723aa84fc3a410598d4a6ae0b66fd926e7
+SHA256: 71a7766fd3cac16b3ef23d12f1406cf9ab4456979f09c00ba31d59b9e7d003eb
+SHA512: 180d9e099106a9d3dcaa0c82c8c3b1078fa6a79e481ebee700601f68b3d11d7481600ff5aad1c9d9827190b326992069345613ad0c0e5fc4ac24e0b760bdff4d
+Description: INDI driver for Talon6 Roll Off Roof.
+ .
+ Talon6 is a control system for obersvatory automation
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-ticfocuser-ng
+Architecture: amd64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 1299
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 13.1), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.9)
+Filename: pool/main/indi-ticfocuser-ng_1.0.ab20261202-r27_amd64.deb
+Size: 315520
+MD5sum: f38a392919c581fbce56408e1d9e394e
+SHA1: 3088340ab40c016e3f672bb32e094e37682a3977
+SHA256: ba9a8579f5708959e572f09ebeb0eb1d8b748df63e7044452a490653bf3299c9
+SHA512: 340afd46e8dcc7bf9b7680d0f3b42b15b2372bee5d0b7d8d84b9cbcae08cb2494ee8fc52e8110b0d4812fbab92a8b14aab1f1740e0721c1ef88bb465e63f4bbd
+Description: INDI Driver for ticfocuser-ng
+ Driver for ticfocuser-ng.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-ticfocuser-ng
+Architecture: arm64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 1520
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 13.1), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.9)
+Filename: pool/main/indi-ticfocuser-ng_1.0.ab20261202-r27_arm64.deb
+Size: 290896
+MD5sum: a18abb1d0ecb27dee4258d3aa454c50c
+SHA1: 6ad6c25ae7fb7c91131fd102a80ac3dba04038ab
+SHA256: e6101c2755ef04978596498fa0c276acd4722866c96195178ce039305f1c6eac
+SHA512: 42bb3e0527105f7a1e968aefd2b0e265f227f40cb61ceb5fac65561af0e134af53913c4240abd3993f87de0d6dc9f63dd284cb9d1ea8035774b12430eaf22c5d
+Description: INDI Driver for ticfocuser-ng
+ Driver for ticfocuser-ng.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-toupbase
+Architecture: amd64
+Version: 2.4+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 2525
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libtoupcam, libaltaircam, libbressercam, libogmacam, libsvbonycam, libtscam, libstarshootg, libnncam, libmallincam, libomegonprocam, libmeadecam
+Filename: pool/main/indi-toupbase_2.4.ab20261202-r27_amd64.deb
+Size: 127420
+MD5sum: 233aa9b27ae398c9869b065cbea4a8ca
+SHA1: f00804fbb4d4ac888f9173210ee23f06d19972bc
+SHA256: bfca205b1e9e3512576528a9371c048afed63284bb877b819815704e3a9efbf7
+SHA512: 2d80e9906badb682cd770dd746089d4b510fc9322de79e0c6f628e25ff8a5f5887b1c2967b21b8b09412448c63f85509dc745d7f905a89530dc81724d265e54a
+Description: INDI Driver for Touptek based cameras
+ Driver for Touptek based cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-toupbase
+Architecture: arm64
+Version: 2.4+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 3065
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), libtoupcam, libaltaircam, libbressercam, libogmacam, libsvbonycam, libtscam, libstarshootg, libnncam, libmallincam, libomegonprocam, libmeadecam
+Filename: pool/main/indi-toupbase_2.4.ab20261202-r27_arm64.deb
+Size: 121084
+MD5sum: 2e1a97d618efb7d344dc21b65570c6e3
+SHA1: 6de4bf81789aa0e3e096e237522ce122d98873bf
+SHA256: 665e41be176fa8bca271db7c5d202f610f68bc83b59e09d7d8fad4f5b60f3d67
+SHA512: 9b069ac9ffbe3f69789ddc6a535105682d93391d86f239d87131c25b30afd75a1827edd7fda1b17e83c87b3a52cd0de7f3df7668574c3453a69cb3b7e17de21c
+Description: INDI Driver for Touptek based cameras
+ Driver for Touptek based cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-tyr
+Architecture: amd64
+Version: 0.3.0-1+ab20261202-r27
+Priority: optional
+Section: science
+Maintainer: Prometheus Astro <support@prometheusastro.com>
+Installed-Size: 526
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), indi-bin (>= 2.2.5)
+Filename: pool/main/indi-tyr_0.3.0-1.ab20261202-r27_amd64.deb
+Size: 170300
+MD5sum: a2ed6742ed354e71987bb863267ee079
+SHA1: 69e56ac139d8e6fa65622931c8999e5225b8374b
+SHA256: a7d91a4335435a3a5cc0261a4e340c58c9278bb798ca526a41321e4d9c36bbf1
+SHA512: ea6aaa052bf699032775f1199f0a04ebc22a747ac7773781b2a5a8021d65926ec9afcfccd702921e8116f2245cddfbc2adc07dd6177612758471c87ab1c7cd37
+Homepage: https://prometheusastro.com/
+Description: INDI telescope driver for the Prometheus Astro Tyr mount
+ Controls Tyr harmonic-drive telescope mounts through USB serial or TCP/IP.
+ Supports GoTo, Sync, tracking, guiding, Home, Park, shared precise slew speed,
+ mount configuration, Bluetooth controller management and Wi-Fi settings.
+ TCP management requires Tyr firmware v1.2.10 or later.
+
+Package: indi-tyr
+Architecture: arm64
+Version: 0.3.0-1+ab20261202-r27
+Priority: optional
+Section: science
+Maintainer: Prometheus Astro <support@prometheusastro.com>
+Installed-Size: 538
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11), indi-bin (>= 2.2.5)
+Filename: pool/main/indi-tyr_0.3.0-1.ab20261202-r27_arm64.deb
+Size: 152124
+MD5sum: 1d90c9595eda54ffc67b582f5d72dcd4
+SHA1: ba07dcca4513773a63f786f1a741cf4f34a422b1
+SHA256: c4c61c0c0907224e1a971656a4c615670fb4d7e063b854138280eb10c3f4b8f5
+SHA512: 265bbb4f926f1990422422260441342473a72a2cd0a803424f14658e41065cb81903a8afda99c88a2d126749aaeb02d57eb7abc0c6a41d0972cc79108f73337e
+Homepage: https://prometheusastro.com/
+Description: INDI telescope driver for the Prometheus Astro Tyr mount
+ Controls Tyr harmonic-drive telescope mounts through USB serial or TCP/IP.
+ Supports GoTo, Sync, tracking, guiding, Home, Park, shared precise slew speed,
+ mount configuration, Bluetooth controller management and Wi-Fi settings.
+ TCP management requires Tyr firmware v1.2.10 or later.
+
+Package: indi-weather-mqtt
+Architecture: amd64
+Version: 1.2+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Radek Kaczorek <rkaczorek@gmail.com>
+Installed-Size: 58
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libmosquitto1 (>= 1.0), libstdc++6 (>= 5.2)
+Filename: pool/main/indi-weather-mqtt_1.2.ab20261202-r27_amd64.deb
+Size: 13440
+MD5sum: 7d60a420e0521e5f585d0d20d5043d25
+SHA1: 73e614798579b923ff41b14cdfe953260b0edb06
+SHA256: a7a99e33773fb1a41df35b3c54054eb2ff184b0ddfeb227c63d34abdb21d53a9
+SHA512: 91979e35733b43aaebb727083d4282ec4f2a4d9ced711ee6b4ea5e507cbae429a7f3dcc9e08b74b8353b0f6a406754793dd31dba7feec8323d63d05c8dca506b
+Description: INDI Weather MQTT - weather driver using MQTT broker as a data source
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-weather-mqtt
+Architecture: arm64
+Version: 1.2+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Radek Kaczorek <rkaczorek@gmail.com>
+Installed-Size: 78
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libmosquitto1 (>= 1.0), libstdc++6 (>= 5.2)
+Filename: pool/main/indi-weather-mqtt_1.2.ab20261202-r27_arm64.deb
+Size: 12432
+MD5sum: 1e2b150a65a62a80b5ba9eed9fae07a8
+SHA1: 63f309607ff310c546eb286fe8a99fd1315c0bb9
+SHA256: 05ce2538b926ae3cbd492f0f08aae092ad677af9aa7eca56347fb65652961793
+SHA512: 392a90ed5ba6de468838146e069b0418f433e2c81372b76febfd0d437727b4bad44317a844e6e15d34a8d9148a43bfad3c25baf3c5554b650a263dbb707defbe
+Description: INDI Weather MQTT - weather driver using MQTT broker as a data source
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-webcam
+Architecture: amd64
+Version: 1.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 107
+Depends: libavcodec61 (>= 7:7.1.5), libavdevice61 (>= 7:7.1.5), libavformat61 (>= 7:7.1.5), libavutil59 (>= 7:7.1.5), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 6), libswscale8 (>= 7:7.1.5)
+Filename: pool/main/indi-webcam_1.1.ab20261202-r27_amd64.deb
+Size: 32880
+MD5sum: 855267ed70feb9cd842312be40400a64
+SHA1: 6480d3670b477bebe966a0aa5c4d4d05090a27a7
+SHA256: d91cdcdf97d93d5acfe23308b2a1a494b722984263e98b67cc66143b8375b9d4
+SHA512: c4eadfcc787c3198345af6d77e12c7d49d0fac9f0661ce2d07ac326f0d7d4fd1b68809c5f79376e3476e342b5df7aa1e77d08b23e66bf5387eda180df40f85a1
+Description: INDI Driver for FFMPEG based web cameras.
+ Driver for FFMPEG Cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-webcam
+Architecture: arm64
+Version: 1.1+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 143
+Depends: libavcodec61 (>= 7:7.1.5), libavdevice61 (>= 7:7.1.5), libavformat61 (>= 7:7.1.5), libavutil59 (>= 7:7.1.5), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 6), libswscale8 (>= 7:7.1.5)
+Filename: pool/main/indi-webcam_1.1.ab20261202-r27_arm64.deb
+Size: 30168
+MD5sum: 647e5006dcafefd917ca0418f19af515
+SHA1: e7f4a438b6701574a0fa696b4961945b57ceef10
+SHA256: 4b15dc19b30f6791bdeced5fbf2790eb285eb2ef284af45b8c7d6e3b65e352d1
+SHA512: 2e181f70b112e104f5b40530de1df5b7e7a2c2f13db4c838dd05b3e540946293fc8a06a278be7a316ac88e44ae0aca99c6af22af4d504ae0db40904bebf44d68
+Description: INDI Driver for FFMPEG based web cameras.
+ Driver for FFMPEG Cameras.
+ .
+ This driver is compatible with any INDI client such as KStars or Xephem.
+
+Package: indi-weewx-json
+Architecture: amd64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Rick Bassham <brodrick.bassham@gmail.com>
+Installed-Size: 126
+Depends: libc6 (>= 2.38), libcurl3t64-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-weewx-json_1.0.ab20261202-r27_amd64.deb
+Size: 37876
+MD5sum: ec2ace089f56178b8b3774e8b7bf5904
+SHA1: 2af1a21ff68616776f3f62ea3c7374204ea35dc9
+SHA256: 56f68fd73c4caba61b7a637848c8c6f1668c5a5ab2766bf53b7a8dfc45f08850
+SHA512: 7e8d632860a10a7f322ac26856ce1819ddbd14636e2abf47de50941e2724d5b26c518bcfa0e13adf4cf4ffb4fc22fd127418a231336fa6fcd41e6cde90189c1a
+Description: INDI driver for the WeeWX Weather Station
+
+Package: indi-weewx-json
+Architecture: arm64
+Version: 1.0+ab20261202-r27
+Priority: extra
+Section: science
+Maintainer: Rick Bassham <brodrick.bassham@gmail.com>
+Installed-Size: 142
+Depends: libc6 (>= 2.38), libcurl3t64-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libindi1, libstdc++6 (>= 11)
+Filename: pool/main/indi-weewx-json_1.0.ab20261202-r27_arm64.deb
+Size: 35036
+MD5sum: 3dcfb9a15f7b6d6399627b7a2f3e9f8b
+SHA1: c97a84921718c68fd26fa6037a61e2419e1cf660
+SHA256: 15347357680dfefc774817f2221944437eafaef1e90421866f9e89d0cca564f5
+SHA512: cb00be7a21f5f6032e3e89eba7bcbec26a64cf2eee76c463dadf134a3fa415918da6856877f47cc548e661b745a791377823023ebc4d4f565150a82a4277e51a
+Description: INDI driver for the WeeWX Weather Station
+
+Package: libaltaircam
+Architecture: amd64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 26831
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libaltaircam_60.33015.20261024.ab20261202-r27_amd64.deb
+Size: 4017472
+MD5sum: dbf2cd0d53cfa9eacbbbf87e8f330268
+SHA1: 11d21eaa14bb01a1423313addb49ef55c5258131
+SHA256: 4c4725edceb4337d9a5c93f78b36d1fc8cf375af1b47244b24eb1a682fd6231f
+SHA512: 787b442622090b050fc0fa363eb82bff8662c50befc8a07785db7a335002e7f4a30cd61c443bb7fc671d496a1ab66ed02e26fdb0e1c0bb69577848963f828b24
+Description: Library for Altair Astro Cameras.
+
+Package: libaltaircam
+Architecture: arm64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 8627
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libaltaircam_60.33015.20261024.ab20261202-r27_arm64.deb
+Size: 1205956
+MD5sum: 667d47f93343ea3905669870d1cdcbc1
+SHA1: 9a3e3f5eb56f51e23d0db02d919722f77e883b73
+SHA256: c7262a9dc68a83cb1d089262af8508cacff2bab787a603de707c04fd49738d2b
+SHA512: f49ef345b5768971c71c672b2162e629eb55011961f2fd769a48bfcd331b1a0ed30ab30a34b766ce64f0e91fa58bf0d2b2e596bd7139dfb8f80aa62248a8f160
+Description: Library for Altair Astro Cameras.
+
+Package: libapogee3-dev
+Architecture: amd64
+Version: 3.2+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libapogee3
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 245
+Depends: libapogee3
+Filename: pool/main/libapogee3-dev_3.2.ab20261202-r27_amd64.deb
+Size: 36556
+MD5sum: a13efcb7982a0ebc78e3ac80537d7a1d
+SHA1: 70de66f529e162d20c54ca357695959a38a17e38
+SHA256: b4160612ab30aa7019e2c5d6a2c0db74f90ff61fb0d480260112c83f0a7b380c
+SHA512: fed63ec7ee61ad58db7ae0101d01fc0d41fd14e1b34cb21368c798228d6fa79847021a247c6fa9e7df74daf0d808609d7ef5461169cb2eed2610c80c48899ba6
+Description: Apogee Library development headers
+ .
+ This package includes development headers for Apogee CCDs and Filter Wheels.
+
+Package: libapogee3-dev
+Architecture: arm64
+Version: 3.2+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libapogee3
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 245
+Depends: libapogee3
+Filename: pool/main/libapogee3-dev_3.2.ab20261202-r27_arm64.deb
+Size: 36548
+MD5sum: 29344b56337a480f6ee9cf92859e1e36
+SHA1: 34d653871bf34f40b90be7e1dbed1efd72ae486f
+SHA256: 6ae227661d63d79617aa38c8d4c7379523e80e7f2abe57ce4fc6dda748a16207
+SHA512: b38bb343ad88cb63ed5bf10aa7660d80f4abf8deceda97beedcbc606fe4bf9789be668938ffdf74c55efe3d5c1120a3e1e4c1bedb4da88e4c8d170460ed6db51
+Description: Apogee Library development headers
+ .
+ This package includes development headers for Apogee CCDs and Filter Wheels.
+
+Package: libapogee3
+Architecture: amd64
+Version: 3.2+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 7927
+Depends: libc6 (>= 2.32), libcurl3t64-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libstdc++6 (>= 14), libusb-1.0-0 (>= 2:1.0.8)
+Filename: pool/main/libapogee3_3.2.ab20261202-r27_amd64.deb
+Size: 417872
+MD5sum: 8c716383a3db6f5949301a005a671dfb
+SHA1: 1dd44f8a1af076e5074414a54e17a156ebbc627e
+SHA256: 95fa2f5700501fe1ffdfb4d7ede58b004e1cfadfd6d6fd023cf82fd618c709aa
+SHA512: 609e34f00017416c82dd0653f54c90d9fa978b9fc7bf98ae3b08fcf0aabe6b3635e47bedad78b8b91d5943da1765ce0f3ad614ead9f8338b9cc9d679742aa6bc
+Description: Apogee Library
+ .
+ This package includes library to control Apogee CCDs and Filter Wheels.
+
+Package: libapogee3
+Architecture: arm64
+Version: 3.2+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 7867
+Depends: libc6 (>= 2.32), libcurl3t64-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libstdc++6 (>= 14), libusb-1.0-0 (>= 2:1.0.8)
+Filename: pool/main/libapogee3_3.2.ab20261202-r27_arm64.deb
+Size: 367380
+MD5sum: 5eadd140387a622b6cb3190d6adeea36
+SHA1: 422f8ebfdefe2ef6609f3e518fb06e3fbec03025
+SHA256: 907faf65ef755f009e07e067f0b6ff148a8aa9cdb75ca7d6b0b25ad5367c0cee
+SHA512: 72dc6420351f1b81a7a60911322c36ab9149236336bab4c82e8a6d206db763fb6fe6255e0d7f03ca64eee1742aa44414df9193330d7ebab6f11bac932ce11a1b
+Description: Apogee Library
+ .
+ This package includes library to control Apogee CCDs and Filter Wheels.
+
+Package: libasi
+Architecture: amd64
+Version: 1.410+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Radek Kaczorek <rkaczorek@gmail.com>
+Installed-Size: 4687
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 6), libusb-1.0-0 (>= 2:1.0.16)
+Conflicts: asi-common
+Replaces: asi-common
+Filename: pool/main/libasi_1.410.ab20261202-r27_amd64.deb
+Size: 897716
+MD5sum: 006a154874b88129bc414492bf856558
+SHA1: af5824678906c2641b85be56b2f9884f12e943dd
+SHA256: 6ce2a5553b7e9da301526b48edf1925219f434b042ee06879e5e1ccdc3e4baba
+SHA512: 1a183c9e650525c88736400c4734616069722a950aac26e999a4ceb34e3998fdaf0a329e47f24147abe6d70ccfaadf3d819f64ea9022ac90d6e88ce24955a76c
+Description: Library for ASI Cameras, Filter Wheel, Focuser and ST4
+
+Package: libasi
+Architecture: arm64
+Version: 1.410+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Radek Kaczorek <rkaczorek@gmail.com>
+Installed-Size: 4407
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 4.5), libstdc++6 (>= 6), libusb-1.0-0 (>= 2:1.0.16)
+Conflicts: asi-common
+Replaces: asi-common
+Filename: pool/main/libasi_1.410.ab20261202-r27_arm64.deb
+Size: 809260
+MD5sum: db6a2379c38314c57f667afbcc3ad2f2
+SHA1: d23555e9226c0c603b778bed48e79a50457b5698
+SHA256: 27b2adb2b135bd939e7369c48fc3ebd28a04fe82748eb23cc138a49f5bba9dbf
+SHA512: 45260f35052becbe2dbb4798d7007eb671a59da439fdf0c801cc1b93cead8cd6be30f1985db2a7533adceb8c2dcc6494dc57305efddbd2ffb018e91efa52e227
+Description: Library for ASI Cameras, Filter Wheel, Focuser and ST4
+
+Package: libastroasis
+Architecture: amd64
+Version: 1.1.0+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Radek Kaczorek <rkaczorek@gmail.com>
+Installed-Size: 126
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.0), libusb-1.0-0
+Filename: pool/main/libastroasis_1.1.0.ab20261202-r27_amd64.deb
+Size: 21340
+MD5sum: bd0d604e03de81ea3867fe6abda4c8c5
+SHA1: f58db7c2d6d06d516ad4853f7044283555b53dbe
+SHA256: 03088000bb7eddc71a7d6f3e18a456145bac423e6df6156a1ca466208b857098
+SHA512: 0a1c14c4f3be0fbc1e04c491d9fd27f9995229a43eae8f1454cd56e84d199d71c892fdb567fd994bfcd5eb55d1826bc11aedc0a2439789bfab944c7ad26fd39c
+Description: Library for Astroasis focuser
+
+Package: libastroasis
+Architecture: arm64
+Version: 1.1.0+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Radek Kaczorek <rkaczorek@gmail.com>
+Installed-Size: 110
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.0), libusb-1.0-0
+Filename: pool/main/libastroasis_1.1.0.ab20261202-r27_arm64.deb
+Size: 19860
+MD5sum: 7b0e068f1cbbb297b3900fdd3f1fb056
+SHA1: d649a88b7bd0109f7742ad545475c30185edbdd7
+SHA256: d70b829aff19c3b21a1e7b9da0ddfc3937776a50d5f7eccfd21be4937f328b05
+SHA512: a2f1b02389c8cd3197fa8efe039519edcc9779aa1205f6e58e94119b50a63516630d1c0879b3913198524c43e488c727252c7fc72c2c1ba7bd4229f2c0119538
+Description: Library for Astroasis focuser
+
+Package: libatik
+Architecture: amd64
+Version: 2.2.9+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 35171
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgomp1 (>= 4.2.1), libraw1394-11 (>= 2.1.2), libstdc++6 (>= 6), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.21)
+Conflicts: atikccd
+Replaces: atikccd
+Filename: pool/main/libatik_2.2.9.ab20261202-r27_amd64.deb
+Size: 5926192
+MD5sum: d27ab59c03d6ff950b2d1d6b4f8e6fef
+SHA1: 20a6f456393a550d3059e7701ef989f655a37285
+SHA256: c6a4d81a55e4dd1bf759137408cc4e4ed841a3e2faa074edd078a829f48d8ea5
+SHA512: e2f27aa880a19b2bc7b504e16b34a27976117a9931a97b12e68fec819451141551dd91a62e405c52c1e802717b2e8e55f435e0518bf354bf94aa7c4a54d0b688
+Description: Library for Atik Cameras.
+
+Package: libatik
+Architecture: arm64
+Version: 2.2.9+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 28789
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 6), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.21)
+Conflicts: atikccd
+Replaces: atikccd
+Filename: pool/main/libatik_2.2.9.ab20261202-r27_arm64.deb
+Size: 4909960
+MD5sum: 0a1fb3719c89bab8f959667e720aa401
+SHA1: 8f2c9f174dbb5c4367b1353a848d56b7b38578f4
+SHA256: c1aad5c8c46b60b816074ffa2959b729bdddd607cc93aa9e88d8afa495f211b4
+SHA512: cc01b08a3f05630543cbb8f5295344c7d3c7cd1d2a82036f7452e94a5159f7a942738988f27a2a7e389f5e6e6f0c67caf8d42900eb79324c92f3a3d3d51f4ee8
+Description: Library for Atik Cameras.
+
+Package: libbressercam
+Architecture: amd64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 23880
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libbressercam_60.33015.20261024.ab20261202-r27_amd64.deb
+Size: 4097808
+MD5sum: 4f15e9879fcdb3f2ff2059b71a546314
+SHA1: 7a2cedf52c5f56b204d6c64e1053767a170762d8
+SHA256: f0413032645550da056b5c904c537c3100b3936f457a4251367de03aae8e6569
+SHA512: 5e16c7519510a0bcbce06bee936a8cdb79f17e4ff026f116ff6c4ec0629d9e2fd796e9cf735f684a60fe2685df4ee6e640de76c1d30200331fba777b7a7aad59
+Description: Library for Bresser Cameras.
+
+Package: libbressercam
+Architecture: arm64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 5723
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libbressercam_60.33015.20261024.ab20261202-r27_arm64.deb
+Size: 1282696
+MD5sum: 01fbeb910baefae136d703bea28d4386
+SHA1: e6d77bb4b179e5fc5815fcde195cd2a47caacfa7
+SHA256: e16ce13e495129842dae50cd4cc3f7c3a1442ec7ec95e515484c9df53970fc64
+SHA512: 827730e8928ac7af4302c7f7847dfd84dacf8ed14a3d009635478d22086d37da62b2449a747e574c85c1fda4ff09104a9b3f9ace4e529f074ac4ad0761fbd64a
+Description: Library for Bresser Cameras.
+
+Package: libfli-dev
+Architecture: amd64
+Version: 2.1+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libfli
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 25
+Depends: libfli2
+Filename: pool/main/libfli-dev_2.1.ab20261202-r27_amd64.deb
+Size: 5260
+MD5sum: 69392c6e85de1bdfbf6fbbf50eead59c
+SHA1: 0a14c7351b922a1e6a09007b06c3e73249f41d0d
+SHA256: e499527bb621f64c93038a86cbe71272efda7a78b69248fa77fde524222d05c6
+SHA512: ee8e1fb4c63560cc9764b10a1aca43f98fba3359beb70aae694227ee3bdb9ee5e98e13125bd911dbc91b1d629ca2c03163b187b39c383764bba5c2fdf0d0b9a1
+Description: This contains development headers for the Finger Lakes Instruments library.
+
+Package: libfli-dev
+Architecture: arm64
+Version: 2.1+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libfli
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 25
+Depends: libfli2
+Filename: pool/main/libfli-dev_2.1.ab20261202-r27_arm64.deb
+Size: 5256
+MD5sum: c554152da1d0595bf9593fb532eed923
+SHA1: beea2440699e497e497ccd98db5b360d13d97bb3
+SHA256: dee864140502f0c829b77903236ffb4f77f39bf9f19a21e2717a2921174389c3
+SHA512: a96d7db6dbd1a2db2e11a2fae8e0c5015d130edfdc7f116fc6c98d6effa92de71fec2544ce2a45fcbbab2549153f1ac53f6d097dfde5bdc46c938f9ba836f672
+Description: This contains development headers for the Finger Lakes Instruments library.
+
+Package: libfli2
+Architecture: amd64
+Version: 2.1+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libfli
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 134
+Depends: libc6 (>= 2.34), libusb-1.0-0 (>= 2:1.0.16)
+Filename: pool/main/libfli2_2.1.ab20261202-r27_amd64.deb
+Size: 42536
+MD5sum: 63eaff392e8633c43571d0dc89fe3ba6
+SHA1: 7bc9581c51e8fbb9894e8862cf8b38cdf6b0dd10
+SHA256: f612f3cca463419690a674bc82c3f2561feaf4740d30c8708016be5fef02c7e5
+SHA512: 701e4fc5cf270e5cbfd096038700fdde3308f4bc4dad952dde1b28ec6f832c357e02b6b44c7987c4564349144bbb1a23fcdb838e3d450d46fdac7e3512bd4d78
+Description: Finger Lakes Instrument library is used by applications to control FLI CCDs and Filter wheels.
+
+Package: libfli2
+Architecture: arm64
+Version: 2.1+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libfli
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 146
+Depends: libc6 (>= 2.34), libusb-1.0-0 (>= 2:1.0.16)
+Filename: pool/main/libfli2_2.1.ab20261202-r27_arm64.deb
+Size: 40744
+MD5sum: 8aa74c276726f659da7025de8265f38a
+SHA1: ead37702f0a38c8c264c24c171c47d95edd6b986
+SHA256: 74e32525ee54d337e1c76d0d1fad1fdca95ca14e23eeb4858b80bc3959444617
+SHA512: f8f90b686c6cedd978a8a10e1440dd98c28b2eaeee8cfb119928484bce9a9a9c16cec0d873ab4902f746ec6311603110ffe67b13a119a3aca921040da57c0541
+Description: Finger Lakes Instrument library is used by applications to control FLI CCDs and Filter wheels.
+
+Package: libflipro-dev
+Architecture: amd64
+Version: 2.1+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libfli
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 214
+Depends: libflipro2
+Filename: pool/main/libflipro-dev_2.1.ab20261202-r27_amd64.deb
+Size: 35772
+MD5sum: 35c125e67980031525a17465c6aac7c3
+SHA1: a655246c07a9c139dd754575394dac2435e31f67
+SHA256: 0fb6736f187d5de514316cdff4ea4d95e90778c06272b8a622345f17d6bf7a45
+SHA512: 9920649cc1d2d391f895ee8bb53d15cef6b385cc250cac6110f510cdf4340018f8495172abf025c2a2f2f4fefe0cdb082334d1bdf075ac712a01d2412b10d18e
+Description: This contains development headers for the Finger Lakes Instruments Pro library.
+
+Package: libflipro-dev
+Architecture: arm64
+Version: 2.1+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libfli
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 214
+Depends: libflipro2
+Filename: pool/main/libflipro-dev_2.1.ab20261202-r27_arm64.deb
+Size: 35768
+MD5sum: 86704df24ca2e04a7233c8bee553580b
+SHA1: 2a852c3a2a407bbae1b218a764c53497d332e8b7
+SHA256: 1346face80a3378be19fd2fff05d27d98c422cf2a5b87731c39b5cb367625dfa
+SHA512: 9b5ea4ef7227a83f0d8f8e1e387143101c75434b394a54b2937d4d479b99237a53a1e3e106877333248ca270fba3140424ba4f8569df6752a9979fb6ddd37f0e
+Description: This contains development headers for the Finger Lakes Instruments Pro library.
+
+Package: libflipro2
+Architecture: amd64
+Version: 2.1+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libfli
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 1015
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)
+Filename: pool/main/libflipro2_2.1.ab20261202-r27_amd64.deb
+Size: 259868
+MD5sum: 8d5495d8e269dacc4643100ba4365242
+SHA1: 455bf21d261f4f30d6c2a978e1bcb3fe5413dcd5
+SHA256: 478a93455a0bed03cab320ad26aa8dff06d47ce9d8773a4baa008929379b5262
+SHA512: 4bd7fb97c8bc1a0e45999b5e59bc8961c58580dcfad374e44b46f816152c8fe1a83cffe24e4c4977ad0b7dcc2d90cd299d2dc5e4682d3d068709d4218eabd00b
+Description: Finger Lakes Instrument library is used by applications to control FLI Kepler cameras.
+
+Package: libflipro2
+Architecture: arm64
+Version: 2.1+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libfli
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 989
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)
+Filename: pool/main/libflipro2_2.1.ab20261202-r27_arm64.deb
+Size: 245624
+MD5sum: 47b4f97cd0b2ffe863b3e1febb1f666a
+SHA1: 72f5ea15cd59b63486f319eb5e69a457fb440e43
+SHA256: 45a1d59c8ca9b8b45f25561b07a418fb0d1f90ab38467c55c9eb2ab9053d3042
+SHA512: 3209e37cab9c80396d6f759346322b23ccb3beb44274aae50776ad581103d43e88542e72ff5d631e148c4ceb5820a781c7ae7023cd456843553af11b4317e8a3
+Description: Finger Lakes Instrument library is used by applications to control FLI Kepler cameras.
+
+Package: libindi-data
+Architecture: all
+Version: 2.2.6+ab20261202-r21
+Multi-Arch: foreign
+Priority: optional
+Section: misc
+Source: libindi
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 125
+Filename: pool/main/libindi-data_2.2.6.ab20261202-r21_all.deb
+Size: 62560
+MD5sum: be164374bf7d758a23b3c8776df9905b
+SHA1: 68087762db9f6aaa492e8ba53573371e949e3ac3
+SHA256: 88f61a9aca52d7316b89cd78da83c47e80370cd06bf2b382fbfc01e717c72138
+SHA512: ad8ba152fb1a915ae96a4da352f92dc159f2e39e13f1d0ddcf079a3669e1e0d3ce28bd4d36c1726ef83ecd90f14101f3acc81612895e33a069f9c3d7ea6c3b84
+Homepage: http://www.indilib.org/
+Description: Instrument-Neutral Device Interface library -- shared data
+ INDI (Instrument-Neutral Device Interface) is a distributed XML-based
+ control protocol designed to operate astronomical instrumentation.
+ INDI is small, flexible, easy to parse, scalable, and stateless.
+ It supports common DCS functions such as remote control, data acquisition,
+ monitoring, and a lot more.
+ .
+ This package contains the data files for the INDI library.
+
+Package: libindi-dev
+Architecture: amd64
+Version: 2.2.6+ab20261202-r21
+Priority: optional
+Section: libdevel
+Source: libindi
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 10205
+Depends: libindi1 (= 2.2.6+ab20261202-r21), libusb-1.0-0-dev
+Filename: pool/main/libindi-dev_2.2.6.ab20261202-r21_amd64.deb
+Size: 1164456
+MD5sum: 4a6a5ea0c961c48b15b40381c1c55c9e
+SHA1: 31b6dc2287a485e179ba20635e48f745beae7878
+SHA256: 46bdf83beee465ebf17085a6c40148ea21f5328a2c6c501d872798e43c5a71ee
+SHA512: 0a0cd5488fdcec1bf15f6eb560d91824ea938311628d752e1fb7502daa815bdf31d1bbab5f3790a9404514611235b8ef5a12787c39b6d183f272ec8ea8f10775
+Homepage: http://www.indilib.org/
+Description: Instrument-Neutral Device Interface library -- development files
+ INDI (Instrument-Neutral Device Interface) is a distributed XML-based
+ control protocol designed to operate astronomical instrumentation.
+ INDI is small, flexible, easy to parse, scalable, and stateless.
+ It supports common DCS functions such as remote control, data acquisition,
+ monitoring, and a lot more.
+ .
+ This package contains development headers and libraries for the INDI library.
+
+Package: libindi-dev
+Architecture: arm64
+Version: 2.2.6+ab20261202-r21
+Priority: optional
+Section: libdevel
+Source: libindi
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 10238
+Depends: libindi1 (= 2.2.6+ab20261202-r21), libusb-1.0-0-dev
+Filename: pool/main/libindi-dev_2.2.6.ab20261202-r21_arm64.deb
+Size: 1118516
+MD5sum: 6e560f32278fa1299313cdb4e0c26416
+SHA1: 936bc8281e534dc235c2bbafba357e2008603936
+SHA256: c366397ddd492cfca30547f562c33bf4ecdffd27dfe6407970ecf0c262eb8fa9
+SHA512: 8a44bb032c21795dc75012d1d0a4a429d8290760259d3e4c356d063da8c5cbe0a51db4017475ac8319a7f566689cd3c89cf3780ca4bb1675ffbb2552984840ce
+Homepage: http://www.indilib.org/
+Description: Instrument-Neutral Device Interface library -- development files
+ INDI (Instrument-Neutral Device Interface) is a distributed XML-based
+ control protocol designed to operate astronomical instrumentation.
+ INDI is small, flexible, easy to parse, scalable, and stateless.
+ It supports common DCS functions such as remote control, data acquisition,
+ monitoring, and a lot more.
+ .
+ This package contains development headers and libraries for the INDI library.
+
+Package: libindi1
+Architecture: amd64
+Version: 2.2.6+ab20261202-r21
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libindi
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 3908
+Depends: libc6 (>= 2.38), libcfitsio10t64 (>= 4.2.0~), libcurl3t64-gnutls (>= 7.16.2), liberfa1 (>= 1.5.0), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 3.0), libgsl28 (>= 2.8+dfsg), libgslcblas0 (>= 2.8), libjpeg62-turbo (>= 1.3.1), libnova-0.16-0t64 (>= 0.16), libogg0 (>= 1.0rc3), libstdc++6 (>= 14), libtheoradec1 (>= 1.0), libtheoraenc1 (>= 1.0), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.9), libxisf0 (>= 0.2.13), zlib1g (>= 1:1.1.4), libindi-data (>= 2.2.6+ab20261202-r21), indi-bin (>= 2.2.6+ab20261202-r21)
+Conflicts: libindi-plugins, libindi0, libindialignmentdriver1, libindidriver1
+Replaces: libindi-plugins, libindi0, libindialignmentdriver1, libindidriver1
+Filename: pool/main/libindi1_2.2.6.ab20261202-r21_amd64.deb
+Size: 903548
+MD5sum: 0eeefbd96b8411ae5e79ee16c4d1a5b8
+SHA1: b672c5524fe97f978c5a047ec8f8faaed6bc3735
+SHA256: 0c4a625c93f51ddddf5bd873ddd233f2050c5d0d2ddabcd7b438d82741e33424
+SHA512: 5eb71c65d35e2547e5a81a220364444a8cadd0030d008c236457ebc1a847cf1c0d52def8647894bdce0851233cea2748796f332884fb16eb1b14896d7782e6b5
+Homepage: http://www.indilib.org/
+Description: Instrument-Neutral Device Interface library -- shared library
+ INDI (Instrument-Neutral Device Interface) is a distributed XML-based
+ control protocol designed to operate astronomical instrumentation.
+ INDI is small, flexible, easy to parse, scalable, and stateless.
+ It supports common DCS functions such as remote control, data acquisition,
+ monitoring, and a lot more.
+ .
+ This package contains the shared library.
+
+Package: libindi1
+Architecture: arm64
+Version: 2.2.6+ab20261202-r21
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libindi
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 4008
+Depends: libc6 (>= 2.38), libcfitsio10t64 (>= 4.2.0~), libcurl3t64-gnutls (>= 7.16.2), liberfa1 (>= 1.5.0), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 3.0), libgsl28 (>= 2.8+dfsg), libgslcblas0 (>= 2.8), libjpeg62-turbo (>= 1.3.1), libnova-0.16-0t64 (>= 0.16), libogg0 (>= 1.0rc3), libstdc++6 (>= 14), libtheoradec1 (>= 1.0), libtheoraenc1 (>= 1.0), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.9), libxisf0 (>= 0.2.13), zlib1g (>= 1:1.1.4), libindi-data (>= 2.2.6+ab20261202-r21), indi-bin (>= 2.2.6+ab20261202-r21)
+Conflicts: libindi-plugins, libindi0, libindialignmentdriver1, libindidriver1
+Replaces: libindi-plugins, libindi0, libindialignmentdriver1, libindidriver1
+Filename: pool/main/libindi1_2.2.6.ab20261202-r21_arm64.deb
+Size: 809448
+MD5sum: 4d555c21994c93dc327eabaebd4e75c9
+SHA1: 7b8f6142e78554aa9cb2ab90c1a70b23f8236ca3
+SHA256: 43d67bccaae1e31291775d104ceadbb5ffc825e28a018ee94e8c8d0541054952
+SHA512: ab793095f0825938dd9bb46b45cc6bf3d5cfc88d1488f7778c4645fa5996000f6c3723db11fd291ceb0c5bf4656e87c734d23362aedcc63c91fe5f35584439fa
+Homepage: http://www.indilib.org/
+Description: Instrument-Neutral Device Interface library -- shared library
+ INDI (Instrument-Neutral Device Interface) is a distributed XML-based
+ control protocol designed to operate astronomical instrumentation.
+ INDI is small, flexible, easy to parse, scalable, and stateless.
+ It supports common DCS functions such as remote control, data acquisition,
+ monitoring, and a lot more.
+ .
+ This package contains the shared library.
+
+Package: libinovasdk
+Architecture: amd64
+Version: 1.3.6+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 121
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 4.1.1), libusb-1.0-0 (>= 2:1.0.16)
+Filename: pool/main/libinovasdk_1.3.6.ab20261202-r27_amd64.deb
+Size: 29048
+MD5sum: 793ecf12134135175e284de624215c0d
+SHA1: dee2289c4269f3c736a3a241af53c37905f64245
+SHA256: d7ad519ad68c4ac2ba5c384940b0245b957610b3ffcfd957d5f7b1fd1fe0db5d
+SHA512: 09fa5380dbca114a7c59240b021a08c2c2d77f1236d075f6b319134d0c3259696eedb61ead87b02d7aabdb34b721484999182684ea3c2554622e7bad4c89b35a
+Description: i.Nova Technologies Camera SDK.
+ .
+ This package contains the library.
+
+Package: libinovasdk
+Architecture: arm64
+Version: 1.3.6+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 120
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.0), libstdc++6 (>= 4.1.1), libusb-1.0-0 (>= 2:1.0.16)
+Filename: pool/main/libinovasdk_1.3.6.ab20261202-r27_arm64.deb
+Size: 27860
+MD5sum: 94dec3d721d456554fa1527c2bd6504a
+SHA1: c7841836860e588993b238b7896baf1765841e11
+SHA256: 3b263ddfc76d8510b6cd11d1e2375ae6ca12fa4b7959d73ee0eae01321bfd328
+SHA512: 962681617f7b6a72942f8944bca657c984b74be502a3bde439e7c70c16293d2c64dadd1c1681c88a1d1cd36b6ccd48a8c6cbe3b6a7f21af4ee16e298f9c1ddc5
+Description: i.Nova Technologies Camera SDK.
+ .
+ This package contains the library.
+
+Package: libmallincam
+Architecture: amd64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 24139
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libmallincam_60.33015.20261024.ab20261202-r27_amd64.deb
+Size: 3833756
+MD5sum: 044bc4890932e3f37034f86716358f22
+SHA1: 3fb78254a5b46657fb29707231a13a451c0c000f
+SHA256: a5df7e303b3c30319dd0076ecce7d06ad97387525e824d8340099c0deec34db7
+SHA512: 31e2468dae72a5ab1464dd2e91f47fe08a8ecb1d76c13f2ae1984ac42452e52852bbc40a7c389135c8aa976b061de600cf4c6eb2a9aea4c5129f2c61d13d1295
+Description: Library for Mallincam Cameras.
+
+Package: libmallincam
+Architecture: arm64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 6055
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libmallincam_60.33015.20261024.ab20261202-r27_arm64.deb
+Size: 1040720
+MD5sum: e28e061be3b49eeecbff7d607a076cb6
+SHA1: a6a49061b4f593d64c4701129fa20f436a638229
+SHA256: be2ee39c6717141e748027b78dd52d258f407d69c007a7a2b8d6e3e8089a0c55
+SHA512: c1aeeceb08592e40f7de3ab34c23acbf020f2c2bf3097372a93053fe54e137b319c349c07af4c7cea814b354d2d0355df78c11f501cce8712c398f83573cdca5
+Description: Library for Mallincam Cameras.
+
+Package: libmeadecam
+Architecture: amd64
+Version: 60.32226.20260808+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Ben Gilsrud <bgilsrud@gmail.com>
+Installed-Size: 22333
+Depends: libc6 (>= 2.34), libtoupcam
+Filename: pool/main/libmeadecam_60.32226.20260808.ab20261202-r27_amd64.deb
+Size: 3846120
+MD5sum: f5d036aef13c7f5ec3237e8604d0c3a9
+SHA1: 2e2d338ef75c7f1512aeb499ef3030b998d50e35
+SHA256: b2b1cac88e99f034abacd46166a96f7ba6847fa7799a308c2c5272308263bc7a
+SHA512: 2597d43e3d92c91836f199faa7de77ef3367984a664784caf58eb8e55ffa41f5250f1e5eb11a9f37121460cf43f23c66d670079a304be33a5e3a141367056405
+Description: Library for Meade Touptek Cameras.
+
+Package: libmeadecam
+Architecture: arm64
+Version: 60.32226.20260808+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Ben Gilsrud <bgilsrud@gmail.com>
+Installed-Size: 4560
+Depends: libc6 (>= 2.34), libtoupcam
+Filename: pool/main/libmeadecam_60.32226.20260808.ab20261202-r27_arm64.deb
+Size: 1150668
+MD5sum: 2058d703e00b70f4c340579cc689db40
+SHA1: 310b2c46d28b0286c0739f449ae49e0a54f32869
+SHA256: 1a6abc32a1ff999729fa4ce298235295bcce227530bff795f62cdb7837eef4a4
+SHA512: c1d6267fbe56e52f7f18c8edc69cdc434962aace08d8d31701ead7590e378f8702b791c8d49c9c85a51da6b2363d2f0b8854fb8bc3b59f44e64f186bdef78784
+Description: Library for Meade Touptek Cameras.
+
+Package: libmicam
+Architecture: amd64
+Version: 1.6+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Radek Kaczorek <rkaczorek@gmail.com>
+Installed-Size: 232
+Depends: libc6 (>= 2.34), libusb-1.0-0 (>= 2:1.0.16)
+Filename: pool/main/libmicam_1.6.ab20261202-r27_amd64.deb
+Size: 70228
+MD5sum: 85e89fc1f5e51e73234aa44b05fca38d
+SHA1: 5693092607a9b81e67310bb87a716d7de3e4a769
+SHA256: c73b8fe0ffb22d284e8d8a3506615bb355b18e9d9beac07d6bfee322000470c1
+SHA512: f06ca85ec2f982f3443e1c71055110b4fea051687e4249f1efb9faaaf5c4e548616bd711b7975c8b078b3192b73c64661f34031e781c4b3affe6fae15f37119d
+Description: Library for Moravian Instruments Cameras
+
+Package: libmicam
+Architecture: arm64
+Version: 1.6+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Radek Kaczorek <rkaczorek@gmail.com>
+Installed-Size: 202
+Depends: libc6 (>= 2.17), libusb-1.0-0 (>= 2:1.0.16)
+Filename: pool/main/libmicam_1.6.ab20261202-r27_arm64.deb
+Size: 61268
+MD5sum: 8168e42a31ef3dc99b07822edcf5ff0e
+SHA1: e8ee8d62571f799ca2268e8bf84711db31c65737
+SHA256: 946aed59023460c0d65c35f5ad7372d4da1e19ac9b951f299026a7073fef3349
+SHA512: ba02587c221211266fd98fe40364b42dbce20f5373aae6da31a50000c8e856cd52a4ddd2fada0ed1eae681616051cc2a57edbb90fad67cbe401a954e18955149
+Description: Library for Moravian Instruments Cameras
+
+Package: libnncam
+Architecture: amd64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 68145
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libnncam_60.33015.20261024.ab20261202-r27_amd64.deb
+Size: 7104160
+MD5sum: 854d3454bda207b9066318f863c90dbd
+SHA1: f5c8b93b3844dc5d898ee91ed4905d0678d1f96f
+SHA256: 7f6f2387c008938646c34f4f3c362ab09ef5d276edc4e7f3fb0afd57536cb4f7
+SHA512: 86ed09bbf7a1f77b780d7d3f4e6c32d1b0bce4649af15027108dc374ac86145d886bea8af450113247367ced37051bfd8efdb102bedc4deb5de4cde16508d48c
+Description: Library for Nn Cameras.
+
+Package: libnncam
+Architecture: arm64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 49840
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libnncam_60.33015.20261024.ab20261202-r27_arm64.deb
+Size: 4144364
+MD5sum: 55fb3c4d5c884e3964b2defa5c0f2035
+SHA1: ced76b9189eaa54780d64b1683487f2044256b22
+SHA256: bd307b28e786c0200aef51871631b257f7c3946ad27f57e7c3bf24e3044a0f3f
+SHA512: a058afd476f4d51884b799bdeb291c86ba9bdaa0a747fcbad398b986156ee3e17e3d97f069dd69c586cbaa324ff370d1ce7fc40df9d13491c48a9d764e669087
+Description: Library for Nn Cameras.
+
+Package: libogmacam
+Architecture: amd64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 21904
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libogmacam_60.33015.20261024.ab20261202-r27_amd64.deb
+Size: 3671652
+MD5sum: 20dee35cbc8c6a824f2b3df220e4ea56
+SHA1: a725b3bc822c2a257a7bbe8b3215d9f2c5ceed75
+SHA256: dec903bcdf3534d0896f12d95ec4794993600f2fa12fb52941cfb798d1f04087
+SHA512: 04f4405159d1a03b0e5c08c89c717eced274062b5cc9b27baafee5674b7e78486f5c9970e96be1549a21637419a17aa8cc6ddd4a3605cba4aa338c8f6e54a247
+Description: Library for OGMAVision Cameras.
+
+Package: libogmacam
+Architecture: arm64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 3756
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libogmacam_60.33015.20261024.ab20261202-r27_arm64.deb
+Size: 888200
+MD5sum: d5f17a2cf92764faeaf07befa61fdb09
+SHA1: 87ed179b4e55f960ed9e7aa8381ff50d6abc333c
+SHA256: 9c6fcfec088de75bf98a5f575dc09150ecafc40f2ea21e62faff8109c5eb1360
+SHA512: 6a18d32bceaa3480e67cc472d654e57408d21b9ec0dcb47d0f7fb9839203f33c72b1c11fbd51ee2b40f5126c7439bddfa691b40a01510542c32eade5613db464
+Description: Library for OGMAVision Cameras.
+
+Package: libomegonprocam
+Architecture: amd64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 24200
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libomegonprocam_60.33015.20261024.ab20261202-r27_amd64.deb
+Size: 3818664
+MD5sum: e09aa6f2fb811e29a674d690ed16d429
+SHA1: 786a982651b0d37f1e43616a60ace6b0df397084
+SHA256: 417ba6f23b0dca3fdbc30fc184dc3e851abfb5bb7a8c286875bd9ed1cb774e04
+SHA512: 09b156e295dd4b340add75b86c5f4627cd0789fa7e10c0120e1ad0f7b68593d24acaf440237c7d0720215d15b3d02102b81435caae3e10e6cab7e112b43e0aa4
+Description: Library for Omegon Pro Cameras.
+
+Package: libomegonprocam
+Architecture: arm64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 6024
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libomegonprocam_60.33015.20261024.ab20261202-r27_arm64.deb
+Size: 1046920
+MD5sum: ad4cca5c7bc79b77ce00e5297fa9bb03
+SHA1: 5403a94c86134d4ccd653443f00c4b4910060a51
+SHA256: a86ca8560411395ff9c6fab70a79c893e7ae1d6140e163ba77ef13d898413607
+SHA512: 36d4ef647f69029bb7199a511f596cfec7f5e1a6133fbf35f2b9949d03694877ab393616cc01566f4eeefa837d789236d61b6f32c47aa820cfcd53d5ae4802ce
+Description: Library for Omegon Pro Cameras.
+
+Package: libpktriggercord
+Architecture: amd64
+Version: 0.85.02+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Karl Rees <indidev@karlrees.com>
+Installed-Size: 241
+Depends: libc6 (>= 2.33)
+Filename: pool/main/libpktriggercord_0.85.02.ab20261202-r27_amd64.deb
+Size: 49760
+MD5sum: 5049c55ea9178435402fa8af7590cfb7
+SHA1: a1fddcca17ab1b8f8c63b6097f36e540fa043eba
+SHA256: 4fd65be5260053c793b1e678683babfe5797e370aec70a5e6f1ef4b9f5e0cc18
+SHA512: f949b6e7634f415207a8b5ae675ad3aab9286aa6d90dd873840c6fa623cd014264af4252ca4ee499e0e20fed84b5c9c0f26d3079584bdeac62b5473697883313
+Description: Library for Pentax cameras in MSC mode.
+ Uses pktrigercord - see http://pktriggercord.melda.info/.
+
+Package: libpktriggercord
+Architecture: arm64
+Version: 0.85.02+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Karl Rees <indidev@karlrees.com>
+Installed-Size: 281
+Depends: libc6 (>= 2.33)
+Filename: pool/main/libpktriggercord_0.85.02.ab20261202-r27_arm64.deb
+Size: 47368
+MD5sum: fa3f5676205f087c736c73418a5cafa6
+SHA1: 81033db9286ebe836dfb1ea061218b03fef6cde8
+SHA256: 7acbbe5fd919a3afc4d099d34dda8e0a35b012201b613ded57f191e5e8454317
+SHA512: 23cf1f823a341709374b586a2989e2f4a5b0dc57495b42b8079fdc6761a72bf9f1422cc5a273e4d497eb530d5bee6678f19d34ddadc697ca2bbde2c0f79927fc
+Description: Library for Pentax cameras in MSC mode.
+ Uses pktrigercord - see http://pktriggercord.melda.info/.
+
+Package: libplayerone
+Architecture: amd64
+Version: 1.18+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Hiroshi SAITO <hiro3110g@gmail.com>
+Installed-Size: 629
+Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 6), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.16)
+Filename: pool/main/libplayerone_1.18.ab20261202-r27_amd64.deb
+Size: 177892
+MD5sum: 368fc74cb279ff3f82e2f1869f710bc5
+SHA1: 3fe2041f10cb88b7c87dd5ace1904dd7e155f803
+SHA256: 7dba2bd9f93a111c952930e1bc68004f6e4743b02ccf7556091633930510e213
+SHA512: 23f8104229bccbf94ed4e3f239442696724d66dc282ca29c7d737d6038cd4abdac9ac71e57b23744b25208b119da811fb2ba0a9cf5bccd8d2319dcd62d1cdc90
+Description: Library for Player One Astronomy's Cameras
+
+Package: libplayerone
+Architecture: arm64
+Version: 1.18+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Hiroshi SAITO <hiro3110g@gmail.com>
+Installed-Size: 601
+Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libstdc++6 (>= 6), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.16)
+Filename: pool/main/libplayerone_1.18.ab20261202-r27_arm64.deb
+Size: 159540
+MD5sum: 5ab31dfee20b44201f6d14452b682c04
+SHA1: 791e2be17d8b4239fc695a980edc1958930f072f
+SHA256: 0c45d09b8f468ccd2753d09355be82b04809b7fe4d7a8d1480dc42b268e07d95
+SHA512: c07073340766076c2e2c1f306ecf538582d00d51b562184b76dd26f260d85379b991081a473b0eae93191a8bc1e0ab7db7ec018f37b712155e58000d4d7618ac
+Description: Library for Player One Astronomy's Cameras
+
+Package: libqhy
+Architecture: amd64
+Version: 26.7.21+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 18535
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.16), fxload
+Conflicts: firmware-ccd
+Replaces: firmware-ccd
+Filename: pool/main/libqhy_26.7.21.ab20261202-r27_amd64.deb
+Size: 1327040
+MD5sum: a8901961587648562688c8a7b39c8446
+SHA1: 3d37d901fd709d42abdd8e37d70bf2687aa74f39
+SHA256: 1387ddd1516ba07082b7cf41a3ac579f30a14fad9b0eeba7a4c3538d43786c26
+SHA512: df47fa299b532d02b2f5b925104b99feb1e0d290f8dde1262b49a857a8284cacb4e017ec78ad9a1af19b7b75d03b4596a948cc105add967269b96f39f660a547
+Description: libqhy provide libraries to access and control QHY CCDs and Filter Wheels.
+
+Package: libqhy
+Architecture: arm64
+Version: 26.7.21+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 18278
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), libusb-1.0-0 (>= 2:1.0.16), fxload
+Conflicts: firmware-ccd
+Replaces: firmware-ccd
+Filename: pool/main/libqhy_26.7.21.ab20261202-r27_arm64.deb
+Size: 1214088
+MD5sum: d4fd42358db8f7e347261ee4a2c385de
+SHA1: 3b30fb15bab3f92c179e7abba449de293ffad319
+SHA256: 04bc5d72b486f9a1570b1ef6bc58e77fb19b2c7d192c0e6d624a6426d3ca965c
+SHA512: d6fa1a1b432e951a8b3521f45f3b9f692448d2ccf35e796b37e3dae348ffac86daa68048ec9f0645c1f442ea22b299c3ebff299d8f7bba368c4d23789b2072d4
+Description: libqhy provide libraries to access and control QHY CCDs and Filter Wheels.
+
+Package: libqsi-dev
+Architecture: amd64
+Version: 7.6.2+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libqsi
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 24
+Depends: libqsi7 (= 7.6.2+ab20261202-r27)
+Filename: pool/main/libqsi-dev_7.6.2.ab20261202-r27_amd64.deb
+Size: 4928
+MD5sum: 14f803a6dc0bad58d2d83b3f5f116ba8
+SHA1: d78d1246641374232c721e0e8176410afe619d73
+SHA256: 6073a9e11f63f60dad2f85506dad4682a238120bb1638c76f24c6c29d14096dd
+SHA512: d159276206e59ad2b86c38904585affd6a948ba129e0df3d31a15924a2c5fbc18df0f76658b33c1fbe93da6206cd51d37735b564eca4b55f9465f05282068346
+Description: Quantum Scientific Imaging (QSI) development headers.
+ .
+ This package contains the development files.
+
+Package: libqsi-dev
+Architecture: arm64
+Version: 7.6.2+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libqsi
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 24
+Depends: libqsi7 (= 7.6.2+ab20261202-r27)
+Filename: pool/main/libqsi-dev_7.6.2.ab20261202-r27_arm64.deb
+Size: 4924
+MD5sum: fb0e537e92cd399b9454f98419165210
+SHA1: 55647b031a30dd77436ee170059e50067725ef88
+SHA256: 150f7ab84e730af43debde93305b8dec0fa73e7308f76bf9a05dcf67c4a25158
+SHA512: 562b42d62428496c81f941fb66da3eab29e95d599984534f1960d6dfa6ee17d62a4500ad0af23a6d67a109f7804f06554ce6c405f7d649e983b76dec57e1ec92
+Description: Quantum Scientific Imaging (QSI) development headers.
+ .
+ This package contains the development files.
+
+Package: libqsi7
+Architecture: amd64
+Version: 7.6.2+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libqsi
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 1484
+Depends: libc6 (>= 2.38), libftdi1-2 (>= 1.5), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libftdi1
+Conflicts: libqsi6
+Replaces: libqsi6
+Filename: pool/main/libqsi7_7.6.2.ab20261202-r27_amd64.deb
+Size: 244552
+MD5sum: c4c5a62a758ca2f0c4ac449ec7d95c12
+SHA1: 9013b284e354bbcfc1c9511d328d691bdd5f9edf
+SHA256: 3f53218bcabd83c3e1f8e318b6b7ab6187cf584d69baef8d299678617c3381de
+SHA512: 7991fd8afa7bf6c1da2ad122abe6e4f2007e5edb6c9cae46134f70a2652e64a6a2aaed2d1927b7c6b880ebba913f1ecb8806e227fb609f09bea23f2bff7b238e
+Description: Quantum Scientific Imaging (QSI) library.
+ .
+ This package contains the library.
+
+Package: libqsi7
+Architecture: arm64
+Version: 7.6.2+ab20261202-r27
+Priority: extra
+Section: libs
+Source: libqsi
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 1432
+Depends: libc6 (>= 2.38), libftdi1-2 (>= 1.5), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libftdi1
+Conflicts: libqsi6
+Replaces: libqsi6
+Filename: pool/main/libqsi7_7.6.2.ab20261202-r27_arm64.deb
+Size: 208688
+MD5sum: 8c4bd74891fb28d939574f056e26c06c
+SHA1: 3a75f2f61afe9fa3d260752bdf96cd695ddcd72e
+SHA256: 611fc553cb3a309e00a87561675713a4349a26a53afe99c0c7113d51f18be169
+SHA512: 0ed10bec85152e98cae567ac8c6757ae68365959d320d6c756d93a2aa8af34a1e4d2782daf8af0f81db9ebf30640399e7d3b81666eabf83a14b8c0f0516d6939
+Description: Quantum Scientific Imaging (QSI) library.
+ .
+ This package contains the library.
+
+Package: libricohcamerasdk
+Architecture: amd64
+Version: 1.1.0+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Karl Rees <indidev@karlrees.com>
+Installed-Size: 1520
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), libusb-1.0-0 (>= 2:1.0.9)
+Filename: pool/main/libricohcamerasdk_1.1.0.ab20261202-r27_amd64.deb
+Size: 314404
+MD5sum: 774a7e9f57470024cccc32cbe4910e08
+SHA1: 397ecf5621fa69afd5be7ba7e8770b96077c5dc7
+SHA256: bf93bd9278f506c77f9b447b74582fe8c7430ddc49969768629e9c58d0d2270c
+SHA512: 59d646c891a6fd4d80f42826f9eff55254fd7701fc369671d6be47f08b912bec8c2b7367bc83de9ef4ef040b7657ca8d9376d993306268f847be8fe4489a448f
+Description: Library for using Pentax cameras in PTP mode with INDI.
+ Uses Ricoh Camera SDK - see https://api.ricoh/.
+
+Package: libsbig
+Architecture: amd64
+Version: 4.9.9+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>
+Original-Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 588
+Depends: libc6 (>= 2.14), libusb-1.0-0 (>= 2:1.0.8), fxload
+Conflicts: libsbigudrv2
+Replaces: libsbigudrv2
+Filename: pool/main/libsbig_4.9.9.ab20261202-r27_amd64.deb
+Size: 151716
+MD5sum: 0e30f058bba5229accb6da14a3d1ea53
+SHA1: 35bb8060be6818da36b399bc6df0da5271cf8ab4
+SHA256: 287dfdec7f7a0a68f45491e7704c0b98a3c0eea9fb247418759194d88b970459
+SHA512: 3184c84b8263ea93e873e7fc4038913ca2a732a7487247c4def0e6c34b58f644256571bc8ba76491abd9e7f022d086c1cb8c41f2d780c8e5d4170b4eb0bd1707
+Description: Santa Barbra Instrument Group (SBIG) Universal Library Driver
+ The Official Santa Barbra Instrument Group (SBIG) Universal Library
+ Driver is used by applications to access and control the USB,
+ Parallel Port, and Ethernet versions of the CCD cameras and filter
+ wheels including SBIG ST-7/8/9/10/2K cameras, ST-L cameras, and
+ ST-402/1603/3200 cameras. The firmware is included for all classes of
+ cameras.
+
+Package: libsbig
+Architecture: arm64
+Version: 4.9.9+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>
+Original-Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 735
+Depends: libc6 (>= 2.17), libudev1 (>= 183), fxload
+Conflicts: libsbigudrv2
+Replaces: libsbigudrv2
+Filename: pool/main/libsbig_4.9.9.ab20261202-r27_arm64.deb
+Size: 157548
+MD5sum: 7c47fe2c0a8567fb47aa03636fc1efb6
+SHA1: 69c8a3c48852a3cf8dde8fde6cda439645f2829c
+SHA256: b3ab19c73db405b29b6333ac7add6fe4d9256e239f7050dadb39b7ebe346fce8
+SHA512: 22866187460d06a93c3f91aef291871cc99cd27b346f5bc631af601151eb592ce7c67c1bf56a1b731318147e3ab20629032746be2155573ae21a2fe597b7d568
+Description: Santa Barbra Instrument Group (SBIG) Universal Library Driver
+ The Official Santa Barbra Instrument Group (SBIG) Universal Library
+ Driver is used by applications to access and control the USB,
+ Parallel Port, and Ethernet versions of the CCD cameras and filter
+ wheels including SBIG ST-7/8/9/10/2K cameras, ST-L cameras, and
+ ST-402/1603/3200 cameras. The firmware is included for all classes of
+ cameras.
+
+Package: libstarshootg
+Architecture: amd64
+Version: 60.32226.20260808+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 21720
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libstarshootg_60.32226.20260808.ab20261202-r27_amd64.deb
+Size: 3522516
+MD5sum: 7a9f3df90ba066bce1924bfd4a56d7b1
+SHA1: f5a8f51cd20ed26099dcd7e87bdf08c4ae0003b5
+SHA256: 4b51f75b816fe29338e0b0113a76f5a0ce900c5f791819305a90d8ee6bf36471
+SHA512: 0afca7714cdc516c779d93636a91b26a05bf2e61525539fa2e405a1f9dfd843054c466b417bf5579f29c2d8badf74aeabca88543210468b3062fbb384a779563
+Description: Library for Orion Starshoot G Cameras.
+
+Package: libstarshootg
+Architecture: arm64
+Version: 60.32226.20260808+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 3995
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libstarshootg_60.32226.20260808.ab20261202-r27_arm64.deb
+Size: 870816
+MD5sum: f05787e5e86694788d5fd1f5e3e9a44f
+SHA1: 93c4f873fb488d6dbe7ede96d900615ee3c39898
+SHA256: aec7b38fcb502cc216aef07a08f4d471cf0c34afc87097fd1a9dd0f711a9cef1
+SHA512: e617afa07220da4db0047a0dc053f5d570c8f6f9b93e0b5cfe5ffee29a92c0098558b36ea35bf57a259fdd1079d8163e4d256825b82cea376a739e3a43619765
+Description: Library for Orion Starshoot G Cameras.
+
+Package: libsvbony
+Architecture: amd64
+Version: 1.13.4+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Blaise-Florentin Collin <thx8411@yahoo.fr>
+Installed-Size: 5382
+Depends: libc6 (>= 2.15), libgcc-s1 (>= 3.0), libstdc++6 (>= 6)
+Conflicts: libsv305, libsv305-dbgsym
+Replaces: libsv305, libsv305-dbgsym
+Filename: pool/main/libsvbony_1.13.4.ab20261202-r27_amd64.deb
+Size: 4244928
+MD5sum: 6376d095b60e870a5824b2f922efdc3d
+SHA1: 6fd56b3bb66c4e1307405cadc6cb0e20450d9f9f
+SHA256: 2690e2286b8a2fea037e6e009535e10611b02c5dec3a0879fd948d33f15228a9
+SHA512: 145b2a91304feaf3fe1deb80862293f88948cd73879c9cb7574e20da4dd6627dda931f531d5fa438cd0b8f0787c341c2487039dbf94c7fa33970d53f3832fe9e
+Description: SDK library for the SVBONY Camera
+
+Package: libsvbony
+Architecture: arm64
+Version: 1.13.4+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Blaise-Florentin Collin <thx8411@yahoo.fr>
+Installed-Size: 5193
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), libusb-1.0-0 (>= 2:1.0.9)
+Conflicts: libsv305, libsv305-dbgsym
+Replaces: libsv305, libsv305-dbgsym
+Filename: pool/main/libsvbony_1.13.4.ab20261202-r27_arm64.deb
+Size: 4150980
+MD5sum: cc999ef43e4f8c5400a9d5cf6b5f1df9
+SHA1: 106ccdf5588ac85ca33c9c32b14c794072b60f7b
+SHA256: 252cbde82d1bcca1d0f1401dc39150bf88c32c38f75712a9163671f7db277be8
+SHA512: 09c874fc2659aca3a1980ebf8923cf513ec980dbe49df593eab2afb2b4d628892007b11e6306e2c0a67bb9cdba478b5006c2d0915d9b88af15c80096143c5d06
+Description: SDK library for the SVBONY Camera
+
+Package: libsvbonycam
+Architecture: amd64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 21363
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libsvbonycam_60.33015.20261024.ab20261202-r27_amd64.deb
+Size: 3627412
+MD5sum: f92e73f559461473b7dd4e05d598b510
+SHA1: dbca315c9894499b4da259aec8e3f355d4cc1d86
+SHA256: 2025aa1113458eae5830f2d0e0b8ee2f0f3eda3f80b290e4caaff081bcf06bbd
+SHA512: 086edd58a813651c5504cda6f5858837c4b9575ac13d2b3775396defddc06367d7ca3de3192a56a7362798df9d393ef58ed2a9cd0bc2979e9b6d3970b1f340b6
+Description: Library for SVBONY Cameras.
+
+Package: libsvbonycam
+Architecture: arm64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 3195
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libsvbonycam_60.33015.20261024.ab20261202-r27_arm64.deb
+Size: 858784
+MD5sum: ee6e5370e40605238ab44eef92ad1a98
+SHA1: c857050ba74da04356f4905321bce7c59a41594a
+SHA256: 91d6a3f2e4d7f3aac051945d866b8501922b3c907d5ec67a821334a340441392
+SHA512: 553184b3302e913229f8d8e90f62d7d0a5aa9afa4273e8ed138a54fe7ced276c75c5ceeaf868cd3a2267e9b617b48b70929b8cae5525ddaf6aa8bcce2d0920b8
+Description: Library for SVBONY Cameras.
+
+Package: libtoupcam
+Architecture: amd64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 68147
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libtoupcam_60.33015.20261024.ab20261202-r27_amd64.deb
+Size: 7066912
+MD5sum: bc42b80f9294d43bfa7de25813b2a9eb
+SHA1: 711e950953ebfef2998883da53469be82febf2eb
+SHA256: fa2ee411100f13356e9a408f8586e35a712d2874243b4773c273939cd40ee114
+SHA512: 3a5001b2ae10da2279c5cb1f15b6e8033578402c9f58dcbb1e5426e23170b2fa509dbb3264c94a7fbc2f8782abcf561faaf8270f116220affea429e25305638a
+Description: Library for Touptek Cameras.
+
+Package: libtoupcam
+Architecture: arm64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 49850
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libtoupcam_60.33015.20261024.ab20261202-r27_arm64.deb
+Size: 4179288
+MD5sum: 4e483b266cda549889fcc22b9c8ab271
+SHA1: c56b3b844fb4edfe243eb0354ef3f029a1cb2677
+SHA256: 9e900fdedab3a653846d94d5d1fef6cf3c99350757374892b6026d0af952f624
+SHA512: 3ca69595f2936cac6be31b3be3288b93996e7740622ad071c9f6c7640c8d5c7fb526fd435be50f9517b08640f9fa43ced4cf42377b84c216e86f22962cf075dd
+Description: Library for Touptek Cameras.
+
+Package: libtscam
+Architecture: amd64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 22658
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libtscam_60.33015.20261024.ab20261202-r27_amd64.deb
+Size: 3722256
+MD5sum: 0ce02868d1d1fa1ab06f1f5305273e6b
+SHA1: 96263b553f7edc159ee2d420a9b58d91117e5b1f
+SHA256: af9e434be760140d6bb31ba0df5649db12e90986d494d6f70d26442d45a16e2d
+SHA512: 4ce2277fb3bf31b844ab376a99fe6541d40af3a39e3e489eca39d724366b01b9397202adbd0d8c0d3936b2abeb62d98b3acb706890de4d6a99c8f1bf7c8f9328
+Description: Library for Teleskop Cameras.
+
+Package: libtscam
+Architecture: arm64
+Version: 60.33015.20261024+ab20261202-r27
+Priority: extra
+Section: libs
+Maintainer: Jasem Mutlaq <mutlaqja@ikarustech.com>
+Installed-Size: 4546
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libtscam_60.33015.20261024.ab20261202-r27_arm64.deb
+Size: 952308
+MD5sum: 6cb058ff24307b883587d568f17773cd
+SHA1: 448923583453052450f5391cd58b485822c0c158
+SHA256: c234ec88b22382e84a214b1218129180ddca3b07b0a81acc3d76e7ca54dde7f7
+SHA512: f91bfc0d765343a6a0a7790f6d7af25b1b11a4fd6cb7d2fbd536047ccc30f682c4e3ad79bb9c0e3487ef51a4a661e8c36d03cd5f53e0275da4d38c6dd88af97e
+Description: Library for Teleskop Cameras.
+
