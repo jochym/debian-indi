@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: arm64 amd64
+Codename: stable
+Components: main
+Date: Wed, 09 Dec 2026 20:52:07 +0000
+Description: Debian INDI repository for Debian stable
+Label: Debian INDI Repository
+Origin: Debian INDI
+Suite: stable
+MD5Sum:
+ 0800537385b7ec1407b0303569ac4c2a              217 Release
+ 32408c0aa9f005ed4cc8d57c82a6bd2b           155636 main/binary-amd64/Packages
+ 3c2a0949346cf767d7dabfc044bff546            43656 main/binary-amd64/Packages.gz
+ 32408c0aa9f005ed4cc8d57c82a6bd2b           155636 main/binary-arm64/Packages
+ 3c2a0949346cf767d7dabfc044bff546            43656 main/binary-arm64/Packages.gz
+SHA1:
+ 018119818aefcce8f8d6c80f718161bb75895b45              217 Release
+ c98b8560a34cf69929e75a83e4408e05b83bab66           155636 main/binary-amd64/Packages
+ d2fb72b448463bb01dac0ebb3ff508dba15b8278            43656 main/binary-amd64/Packages.gz
+ c98b8560a34cf69929e75a83e4408e05b83bab66           155636 main/binary-arm64/Packages
+ d2fb72b448463bb01dac0ebb3ff508dba15b8278            43656 main/binary-arm64/Packages.gz
+SHA256:
+ 58d200c975a2e8f18e37557c7a929a877ac39ac0fd09cc251afc272d06cddddf              217 Release
+ 4674ea8f2264f0061f3422ba5bea1d6fa267dc5653018a662882d1ca7d892e5e           155636 main/binary-amd64/Packages
+ 6ef46b89d018a4fbb399bdfcf9bfe9979f39ae0d0088d48551cd281df14d9707            43656 main/binary-amd64/Packages.gz
+ 4674ea8f2264f0061f3422ba5bea1d6fa267dc5653018a662882d1ca7d892e5e           155636 main/binary-arm64/Packages
+ 6ef46b89d018a4fbb399bdfcf9bfe9979f39ae0d0088d48551cd281df14d9707            43656 main/binary-arm64/Packages.gz
+SHA512:
+ 6c3d856a6773699be98aab9a56e66373a3ae65a7d28cd102b2db4e5f70939bd14ae01fc3208e7eaa23063184ece6104bcce70797ea6837fdb878decf5b49e495              217 Release
+ 3d731e6ad2cfe05032a0e5477b9b5aa31e3aece4d07cd34e5a840d4f4f649aebda3793236c84db73c8af41282caac6aeb750660d2c05f1c959edf53739ffe6be           155636 main/binary-amd64/Packages
+ 77c6b710f1af60936d36cc576e06501255414bce09a416000a5be78acb6e76db5d4ea0e4d6fb0ad38a43b45760ec2628817b2e7397dd90468118eaa33fdf8637            43656 main/binary-amd64/Packages.gz
+ 3d731e6ad2cfe05032a0e5477b9b5aa31e3aece4d07cd34e5a840d4f4f649aebda3793236c84db73c8af41282caac6aeb750660d2c05f1c959edf53739ffe6be           155636 main/binary-arm64/Packages
+ 77c6b710f1af60936d36cc576e06501255414bce09a416000a5be78acb6e76db5d4ea0e4d6fb0ad38a43b45760ec2628817b2e7397dd90468118eaa33fdf8637            43656 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQQL2cCX5cbMGwXAf8jk1MJQEYYsWAUCaxm/eAAKCRDk1MJQEYYs
+WEDGAP99bpSgbVZkl1Ili+cCIwrouQPuI18I2x26TBg+O9adngEAxqkvYcioRQuR
+dwivMSLHTGt/9FbtuN12Kf2ZSYCp1gI=
+=5GR5
+-----END PGP SIGNATURE-----
