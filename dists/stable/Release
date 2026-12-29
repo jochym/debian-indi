@@ -1,0 +1,32 @@
+Architectures: arm64 amd64
+Codename: stable
+Components: main
+Date: Tue, 29 Dec 2026 15:27:41 +0000
+Description: Debian INDI repository for Debian stable
+Label: Debian INDI Repository
+Origin: Debian INDI
+Suite: stable
+MD5Sum:
+ 647026f70e821526f519168ae831c1a6              217 Release
+ 6fcb900ae448e2375ae2b139727dba5e           155636 main/binary-amd64/Packages
+ 6b1774b22f4a37a962c6fb17ba6b6c36            43689 main/binary-amd64/Packages.gz
+ 6fcb900ae448e2375ae2b139727dba5e           155636 main/binary-arm64/Packages
+ 6b1774b22f4a37a962c6fb17ba6b6c36            43689 main/binary-arm64/Packages.gz
+SHA1:
+ edd75eed21948c7f6f5b8a64f2571e8f508c5229              217 Release
+ 46b2cd043a6a380b1efc90827a68b175d8c6a47d           155636 main/binary-amd64/Packages
+ 8e7dc2db9b435c263a4838174b8dadaf1898a000            43689 main/binary-amd64/Packages.gz
+ 46b2cd043a6a380b1efc90827a68b175d8c6a47d           155636 main/binary-arm64/Packages
+ 8e7dc2db9b435c263a4838174b8dadaf1898a000            43689 main/binary-arm64/Packages.gz
+SHA256:
+ d0e048b3f8aa8abf5beff9406a5a9e71ad674bd3b53695cb0d64902cae10617e              217 Release
+ 78198342b8b64f356028e2acdcc886e0b491afeba6ae194e7e52c71493db03c5           155636 main/binary-amd64/Packages
+ 3a620212afe05ee6bc8653c86f0136bcbbf4bb51599277627edc3f3bbcaeb69c            43689 main/binary-amd64/Packages.gz
+ 78198342b8b64f356028e2acdcc886e0b491afeba6ae194e7e52c71493db03c5           155636 main/binary-arm64/Packages
+ 3a620212afe05ee6bc8653c86f0136bcbbf4bb51599277627edc3f3bbcaeb69c            43689 main/binary-arm64/Packages.gz
+SHA512:
+ 12ceb3a5d87bae279fe6fc6e660ec9db9ae142d7076a49d195118300017bd70c9ff5bb9170d18dab09d044e3fc139ee913c8790f13235f44bf10dd0b0c8020ae              217 Release
+ 97d88fb8990f4a85ee806d0cb64d140604a8b2a3f5571f8a5a3f96287c8ad1bee7b73166fbbc840b6749f700a00ebc6e466beb4eeb0becfb92089f4049547608           155636 main/binary-amd64/Packages
+ 9639c53b34b8790562a8d5a358bbdb811d13d35fc9ac5870d2951611e92143935b6349611a1941f67e3e37bb14cd3eb2ca5b05ee8df96b4e1ef733a1f2c2235c            43689 main/binary-amd64/Packages.gz
+ 97d88fb8990f4a85ee806d0cb64d140604a8b2a3f5571f8a5a3f96287c8ad1bee7b73166fbbc840b6749f700a00ebc6e466beb4eeb0becfb92089f4049547608           155636 main/binary-arm64/Packages
+ 9639c53b34b8790562a8d5a358bbdb811d13d35fc9ac5870d2951611e92143935b6349611a1941f67e3e37bb14cd3eb2ca5b05ee8df96b4e1ef733a1f2c2235c            43689 main/binary-arm64/Packages.gz
